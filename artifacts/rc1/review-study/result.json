@@ -1,0 +1,6240 @@
+{
+  "protocol": "synthetic-review-v1",
+  "primary_seed": 317,
+  "device_bootstrap": 200,
+  "rates": {
+    "clear": [
+      0.96,
+      0.92
+    ],
+    "other": [
+      0.67,
+      0.68
+    ]
+  },
+  "runs": [
+    {
+      "seed": 317,
+      "inputs": {
+        "train": {
+          "devices": 650,
+          "n": 3082,
+          "positives": 486,
+          "cold": 798,
+          "edges": 3725,
+          "first": 100,
+          "matured": 3048,
+          "input_sha256": "77b20721f83eb6d78e32b996d9185f73f31d6320d735e0c505973d9734c8ebb0"
+        },
+        "select": {
+          "devices": 380,
+          "n": 1604,
+          "positives": 213,
+          "cold": 453,
+          "edges": 1916,
+          "first": 10100,
+          "matured": 13048,
+          "input_sha256": "6cf92484b93587ed58d5e9177cae2705d8066da9be538ca007ede182f4a99170"
+        },
+        "stable": {
+          "devices": 400,
+          "n": 1766,
+          "positives": 242,
+          "cold": 483,
+          "edges": 2094,
+          "first": 20100,
+          "matured": 23049,
+          "input_sha256": "5ac5dffe43068fcb2fc8b884f6ffab5358f8c5379e119f21bcdd638463e71830"
+        },
+        "shift": {
+          "devices": 400,
+          "n": 1843,
+          "positives": 113,
+          "cold": 489,
+          "edges": 2226,
+          "first": 30100,
+          "matured": 33048,
+          "input_sha256": "691c3cce5294335972c4ec7f4dccbc0f7d3de64ad8059ac2d9a0c036de785656"
+        }
+      },
+      "frozen": {
+        "weights": {
+          "local": [
+            -2.1324412,
+            1.0527538339,
+            0.4717198517
+          ],
+          "score": [
+            -2.6394492497,
+            1.0608395845,
+            0.4953972966,
+            0.4102375404
+          ]
+        },
+        "choices": {
+          "solo": [
+            2800,
+            0
+          ],
+          "joint": [
+            3000,
+            5
+          ]
+        },
+        "percent": 15,
+        "fixed": 3000,
+        "false_negative_cost": 6,
+        "false_positive_cost": 1
+      },
+      "selection": {
+        "12": {
+          "capacity": 192,
+          "fixed": 197,
+          "blocked": "fixed_alone_exceeds_capacity"
+        },
+        "15": {
+          "capacity": 240,
+          "fixed": 197,
+          "choices": {
+            "solo": [
+              2800,
+              0
+            ],
+            "joint": [
+              3000,
+              5
+            ]
+          },
+          "solo": {
+            "n": 259,
+            "cost": 872,
+            "excess": 19
+          },
+          "joint": {
+            "n": 237,
+            "cost": 878,
+            "excess": 0
+          },
+          "frontier": [
+            {
+              "cut": 800,
+              "degree": 0,
+              "solo_n": 974,
+              "solo_cost": 922,
+              "union_n": 974,
+              "union_cost": 922
+            },
+            {
+              "cut": 800,
+              "degree": 1,
+              "solo_n": 763,
+              "solo_cost": 914,
+              "union_n": 812,
+              "union_cost": 851
+            },
+            {
+              "cut": 800,
+              "degree": 3,
+              "solo_n": 473,
+              "solo_cost": 939,
+              "union_n": 579,
+              "union_cost": 807
+            },
+            {
+              "cut": 800,
+              "degree": 5,
+              "solo_n": 331,
+              "solo_cost": 1007,
+              "union_n": 468,
+              "union_cost": 843
+            },
+            {
+              "cut": 800,
+              "degree": 8,
+              "solo_n": 164,
+              "solo_cost": 1162,
+              "union_n": 336,
+              "union_cost": 921
+            },
+            {
+              "cut": 1000,
+              "degree": 0,
+              "solo_n": 839,
+              "solo_cost": 864,
+              "union_n": 839,
+              "union_cost": 864
+            },
+            {
+              "cut": 1000,
+              "degree": 1,
+              "solo_n": 672,
+              "solo_cost": 893,
+              "union_n": 721,
+              "union_cost": 830
+            },
+            {
+              "cut": 1000,
+              "degree": 3,
+              "solo_n": 423,
+              "solo_cost": 945,
+              "union_n": 529,
+              "union_cost": 813
+            },
+            {
+              "cut": 1000,
+              "degree": 5,
+              "solo_n": 299,
+              "solo_cost": 996,
+              "union_n": 436,
+              "union_cost": 832
+            },
+            {
+              "cut": 1000,
+              "degree": 8,
+              "solo_n": 148,
+              "solo_cost": 1146,
+              "union_n": 320,
+              "union_cost": 905
+            },
+            {
+              "cut": 1200,
+              "degree": 0,
+              "solo_n": 730,
+              "solo_cost": 832,
+              "union_n": 730,
+              "union_cost": 832
+            },
+            {
+              "cut": 1200,
+              "degree": 1,
+              "solo_n": 600,
+              "solo_cost": 884,
+              "union_n": 649,
+              "union_cost": 821
+            },
+            {
+              "cut": 1200,
+              "degree": 3,
+              "solo_n": 376,
+              "solo_cost": 940,
+              "union_n": 482,
+              "union_cost": 808
+            },
+            {
+              "cut": 1200,
+              "degree": 5,
+              "solo_n": 264,
+              "solo_cost": 982,
+              "union_n": 401,
+              "union_cost": 818
+            },
+            {
+              "cut": 1200,
+              "degree": 8,
+              "solo_n": 132,
+              "solo_cost": 1137,
+              "union_n": 304,
+              "union_cost": 896
+            },
+            {
+              "cut": 1400,
+              "degree": 0,
+              "solo_n": 628,
+              "solo_cost": 807,
+              "union_n": 628,
+              "union_cost": 807
+            },
+            {
+              "cut": 1400,
+              "degree": 1,
+              "solo_n": 530,
+              "solo_cost": 870,
+              "union_n": 579,
+              "union_cost": 807
+            },
+            {
+              "cut": 1400,
+              "degree": 3,
+              "solo_n": 336,
+              "solo_cost": 942,
+              "union_n": 442,
+              "union_cost": 810
+            },
+            {
+              "cut": 1400,
+              "degree": 5,
+              "solo_n": 236,
+              "solo_cost": 982,
+              "union_n": 373,
+              "union_cost": 818
+            },
+            {
+              "cut": 1400,
+              "degree": 8,
+              "solo_n": 117,
+              "solo_cost": 1136,
+              "union_n": 289,
+              "union_cost": 895
+            },
+            {
+              "cut": 1600,
+              "degree": 0,
+              "solo_n": 540,
+              "solo_cost": 803,
+              "union_n": 540,
+              "union_cost": 803
+            },
+            {
+              "cut": 1600,
+              "degree": 1,
+              "solo_n": 463,
+              "solo_cost": 873,
+              "union_n": 512,
+              "union_cost": 810
+            },
+            {
+              "cut": 1600,
+              "degree": 3,
+              "solo_n": 305,
+              "solo_cost": 939,
+              "union_n": 411,
+              "union_cost": 807
+            },
+            {
+              "cut": 1600,
+              "degree": 5,
+              "solo_n": 213,
+              "solo_cost": 987,
+              "union_n": 350,
+              "union_cost": 823
+            },
+            {
+              "cut": 1600,
+              "degree": 8,
+              "solo_n": 104,
+              "solo_cost": 1137,
+              "union_n": 276,
+              "union_cost": 896
+            },
+            {
+              "cut": 1800,
+              "degree": 0,
+              "solo_n": 474,
+              "solo_cost": 772,
+              "union_n": 474,
+              "union_cost": 772
+            },
+            {
+              "cut": 1800,
+              "degree": 1,
+              "solo_n": 409,
+              "solo_cost": 847,
+              "union_n": 458,
+              "union_cost": 784
+            },
+            {
+              "cut": 1800,
+              "degree": 3,
+              "solo_n": 270,
+              "solo_cost": 925,
+              "union_n": 376,
+              "union_cost": 793
+            },
+            {
+              "cut": 1800,
+              "degree": 5,
+              "solo_n": 190,
+              "solo_cost": 985,
+              "union_n": 327,
+              "union_cost": 821
+            },
+            {
+              "cut": 1800,
+              "degree": 8,
+              "solo_n": 94,
+              "solo_cost": 1141,
+              "union_n": 266,
+              "union_cost": 900
+            },
+            {
+              "cut": 2000,
+              "degree": 0,
+              "solo_n": 406,
+              "solo_cost": 774,
+              "union_n": 406,
+              "union_cost": 774
+            },
+            {
+              "cut": 2000,
+              "degree": 1,
+              "solo_n": 354,
+              "solo_cost": 841,
+              "union_n": 403,
+              "union_cost": 778
+            },
+            {
+              "cut": 2000,
+              "degree": 3,
+              "solo_n": 238,
+              "solo_cost": 928,
+              "union_n": 344,
+              "union_cost": 796
+            },
+            {
+              "cut": 2000,
+              "degree": 5,
+              "solo_n": 167,
+              "solo_cost": 990,
+              "union_n": 304,
+              "union_cost": 826
+            },
+            {
+              "cut": 2000,
+              "degree": 8,
+              "solo_n": 80,
+              "solo_cost": 1141,
+              "union_n": 252,
+              "union_cost": 900
+            },
+            {
+              "cut": 2200,
+              "degree": 0,
+              "solo_n": 349,
+              "solo_cost": 780,
+              "union_n": 355,
+              "union_cost": 779
+            },
+            {
+              "cut": 2200,
+              "degree": 1,
+              "solo_n": 306,
+              "solo_cost": 842,
+              "union_n": 355,
+              "union_cost": 779
+            },
+            {
+              "cut": 2200,
+              "degree": 3,
+              "solo_n": 214,
+              "solo_cost": 939,
+              "union_n": 320,
+              "union_cost": 807
+            },
+            {
+              "cut": 2200,
+              "degree": 5,
+              "solo_n": 153,
+              "solo_cost": 990,
+              "union_n": 290,
+              "union_cost": 826
+            },
+            {
+              "cut": 2200,
+              "degree": 8,
+              "solo_n": 76,
+              "solo_cost": 1137,
+              "union_n": 248,
+              "union_cost": 896
+            },
+            {
+              "cut": 2400,
+              "degree": 0,
+              "solo_n": 298,
+              "solo_cost": 827,
+              "union_n": 315,
+              "union_cost": 809
+            },
+            {
+              "cut": 2400,
+              "degree": 1,
+              "solo_n": 266,
+              "solo_cost": 872,
+              "union_n": 315,
+              "union_cost": 809
+            },
+            {
+              "cut": 2400,
+              "degree": 3,
+              "solo_n": 191,
+              "solo_cost": 979,
+              "union_n": 297,
+              "union_cost": 847
+            },
+            {
+              "cut": 2400,
+              "degree": 5,
+              "solo_n": 140,
+              "solo_cost": 1012,
+              "union_n": 277,
+              "union_cost": 848
+            },
+            {
+              "cut": 2400,
+              "degree": 8,
+              "solo_n": 72,
+              "solo_cost": 1147,
+              "union_n": 244,
+              "union_cost": 906
+            },
+            {
+              "cut": 2600,
+              "degree": 0,
+              "solo_n": 260,
+              "solo_cost": 880,
+              "union_n": 282,
+              "union_cost": 853
+            },
+            {
+              "cut": 2600,
+              "degree": 1,
+              "solo_n": 233,
+              "solo_cost": 916,
+              "union_n": 282,
+              "union_cost": 853
+            },
+            {
+              "cut": 2600,
+              "degree": 3,
+              "solo_n": 170,
+              "solo_cost": 993,
+              "union_n": 276,
+              "union_cost": 861
+            },
+            {
+              "cut": 2600,
+              "degree": 5,
+              "solo_n": 121,
+              "solo_cost": 1028,
+              "union_n": 258,
+              "union_cost": 864
+            },
+            {
+              "cut": 2600,
+              "degree": 8,
+              "solo_n": 59,
+              "solo_cost": 1155,
+              "union_n": 231,
+              "union_cost": 914
+            },
+            {
+              "cut": 2800,
+              "degree": 0,
+              "solo_n": 225,
+              "solo_cost": 901,
+              "union_n": 259,
+              "union_cost": 872
+            },
+            {
+              "cut": 2800,
+              "degree": 1,
+              "solo_n": 203,
+              "solo_cost": 942,
+              "union_n": 259,
+              "union_cost": 872
+            },
+            {
+              "cut": 2800,
+              "degree": 3,
+              "solo_n": 151,
+              "solo_cost": 1009,
+              "union_n": 257,
+              "union_cost": 877
+            },
+            {
+              "cut": 2800,
+              "degree": 5,
+              "solo_n": 107,
+              "solo_cost": 1042,
+              "union_n": 244,
+              "union_cost": 878
+            },
+            {
+              "cut": 2800,
+              "degree": 8,
+              "solo_n": 52,
+              "solo_cost": 1169,
+              "union_n": 224,
+              "union_cost": 928
+            },
+            {
+              "cut": 3000,
+              "degree": 0,
+              "solo_n": 201,
+              "solo_cost": 926,
+              "union_n": 243,
+              "union_cost": 877
+            },
+            {
+              "cut": 3000,
+              "degree": 1,
+              "solo_n": 182,
+              "solo_cost": 956,
+              "union_n": 243,
+              "union_cost": 877
+            },
+            {
+              "cut": 3000,
+              "degree": 3,
+              "solo_n": 137,
+              "solo_cost": 1009,
+              "union_n": 243,
+              "union_cost": 877
+            },
+            {
+              "cut": 3000,
+              "degree": 5,
+              "solo_n": 100,
+              "solo_cost": 1042,
+              "union_n": 237,
+              "union_cost": 878
+            },
+            {
+              "cut": 3000,
+              "degree": 8,
+              "solo_n": 47,
+              "solo_cost": 1164,
+              "union_n": 219,
+              "union_cost": 923
+            },
+            {
+              "cut": 3200,
+              "degree": 0,
+              "solo_n": 171,
+              "solo_cost": 952,
+              "union_n": 226,
+              "union_cost": 902
+            },
+            {
+              "cut": 3200,
+              "degree": 1,
+              "solo_n": 155,
+              "solo_cost": 978,
+              "union_n": 226,
+              "union_cost": 902
+            },
+            {
+              "cut": 3200,
+              "degree": 3,
+              "solo_n": 119,
+              "solo_cost": 1033,
+              "union_n": 226,
+              "union_cost": 902
+            },
+            {
+              "cut": 3200,
+              "degree": 5,
+              "solo_n": 88,
+              "solo_cost": 1072,
+              "union_n": 225,
+              "union_cost": 908
+            },
+            {
+              "cut": 3200,
+              "degree": 8,
+              "solo_n": 41,
+              "solo_cost": 1186,
+              "union_n": 213,
+              "union_cost": 945
+            },
+            {
+              "cut": 3400,
+              "degree": 0,
+              "solo_n": 144,
+              "solo_cost": 1009,
+              "union_n": 215,
+              "union_cost": 926
+            },
+            {
+              "cut": 3400,
+              "degree": 1,
+              "solo_n": 130,
+              "solo_cost": 1037,
+              "union_n": 215,
+              "union_cost": 926
+            },
+            {
+              "cut": 3400,
+              "degree": 3,
+              "solo_n": 100,
+              "solo_cost": 1077,
+              "union_n": 215,
+              "union_cost": 926
+            },
+            {
+              "cut": 3400,
+              "degree": 5,
+              "solo_n": 78,
+              "solo_cost": 1090,
+              "union_n": 215,
+              "union_cost": 926
+            },
+            {
+              "cut": 3400,
+              "degree": 8,
+              "solo_n": 36,
+              "solo_cost": 1195,
+              "union_n": 208,
+              "union_cost": 954
+            },
+            {
+              "cut": 3600,
+              "degree": 0,
+              "solo_n": 127,
+              "solo_cost": 1027,
+              "union_n": 209,
+              "union_cost": 948
+            },
+            {
+              "cut": 3600,
+              "degree": 1,
+              "solo_n": 115,
+              "solo_cost": 1050,
+              "union_n": 209,
+              "union_cost": 948
+            },
+            {
+              "cut": 3600,
+              "degree": 3,
+              "solo_n": 90,
+              "solo_cost": 1095,
+              "union_n": 209,
+              "union_cost": 948
+            },
+            {
+              "cut": 3600,
+              "degree": 5,
+              "solo_n": 72,
+              "solo_cost": 1112,
+              "union_n": 209,
+              "union_cost": 948
+            },
+            {
+              "cut": 3600,
+              "degree": 8,
+              "solo_n": 34,
+              "solo_cost": 1200,
+              "union_n": 206,
+              "union_cost": 959
+            },
+            {
+              "cut": 3800,
+              "degree": 0,
+              "solo_n": 108,
+              "solo_cost": 1057,
+              "union_n": 203,
+              "union_cost": 956
+            },
+            {
+              "cut": 3800,
+              "degree": 1,
+              "solo_n": 97,
+              "solo_cost": 1074,
+              "union_n": 203,
+              "union_cost": 956
+            },
+            {
+              "cut": 3800,
+              "degree": 3,
+              "solo_n": 77,
+              "solo_cost": 1110,
+              "union_n": 203,
+              "union_cost": 956
+            },
+            {
+              "cut": 3800,
+              "degree": 5,
+              "solo_n": 65,
+              "solo_cost": 1126,
+              "union_n": 203,
+              "union_cost": 956
+            },
+            {
+              "cut": 3800,
+              "degree": 8,
+              "solo_n": 31,
+              "solo_cost": 1197,
+              "union_n": 203,
+              "union_cost": 956
+            },
+            {
+              "cut": 4000,
+              "degree": 0,
+              "solo_n": 88,
+              "solo_cost": 1093,
+              "union_n": 199,
+              "union_cost": 966
+            },
+            {
+              "cut": 4000,
+              "degree": 1,
+              "solo_n": 79,
+              "solo_cost": 1105,
+              "union_n": 199,
+              "union_cost": 966
+            },
+            {
+              "cut": 4000,
+              "degree": 3,
+              "solo_n": 61,
+              "solo_cost": 1136,
+              "union_n": 199,
+              "union_cost": 966
+            },
+            {
+              "cut": 4000,
+              "degree": 5,
+              "solo_n": 53,
+              "solo_cost": 1149,
+              "union_n": 199,
+              "union_cost": 966
+            },
+            {
+              "cut": 4000,
+              "degree": 8,
+              "solo_n": 27,
+              "solo_cost": 1207,
+              "union_n": 199,
+              "union_cost": 966
+            },
+            {
+              "cut": 4200,
+              "degree": 0,
+              "solo_n": 77,
+              "solo_cost": 1117,
+              "union_n": 197,
+              "union_cost": 971
+            },
+            {
+              "cut": 4200,
+              "degree": 1,
+              "solo_n": 71,
+              "solo_cost": 1125,
+              "union_n": 197,
+              "union_cost": 971
+            },
+            {
+              "cut": 4200,
+              "degree": 3,
+              "solo_n": 57,
+              "solo_cost": 1153,
+              "union_n": 197,
+              "union_cost": 971
+            },
+            {
+              "cut": 4200,
+              "degree": 5,
+              "solo_n": 49,
+              "solo_cost": 1166,
+              "union_n": 197,
+              "union_cost": 971
+            },
+            {
+              "cut": 4200,
+              "degree": 8,
+              "solo_n": 25,
+              "solo_cost": 1212,
+              "union_n": 197,
+              "union_cost": 971
+            },
+            {
+              "cut": 10000,
+              "degree": 0,
+              "solo_n": 0,
+              "solo_cost": 1278,
+              "union_n": 197,
+              "union_cost": 971
+            },
+            {
+              "cut": 10000,
+              "degree": 1,
+              "solo_n": 0,
+              "solo_cost": 1278,
+              "union_n": 197,
+              "union_cost": 971
+            },
+            {
+              "cut": 10000,
+              "degree": 3,
+              "solo_n": 0,
+              "solo_cost": 1278,
+              "union_n": 197,
+              "union_cost": 971
+            },
+            {
+              "cut": 10000,
+              "degree": 5,
+              "solo_n": 0,
+              "solo_cost": 1278,
+              "union_n": 197,
+              "union_cost": 971
+            },
+            {
+              "cut": 10000,
+              "degree": 8,
+              "solo_n": 0,
+              "solo_cost": 1278,
+              "union_n": 197,
+              "union_cost": 971
+            }
+          ]
+        },
+        "18": {
+          "capacity": 288,
+          "fixed": 197,
+          "choices": {
+            "solo": [
+              2400,
+              1
+            ],
+            "joint": [
+              2400,
+              5
+            ]
+          },
+          "solo": {
+            "n": 315,
+            "cost": 809,
+            "excess": 27
+          },
+          "joint": {
+            "n": 277,
+            "cost": 848,
+            "excess": 0
+          }
+        },
+        "24": {
+          "capacity": 384,
+          "fixed": 197,
+          "choices": {
+            "solo": [
+              2200,
+              0
+            ],
+            "joint": [
+              2200,
+              1
+            ]
+          },
+          "solo": {
+            "n": 355,
+            "cost": 779,
+            "excess": 0
+          },
+          "joint": {
+            "n": 355,
+            "cost": 779,
+            "excess": 0
+          }
+        }
+      },
+      "windows": {
+        "stable": {
+          "capacity": 264,
+          "diagnostics": {
+            "local": {
+              "ap": 0.336399,
+              "auc": 0.741767,
+              "brier": 0.107011
+            },
+            "score": {
+              "ap": 0.343771,
+              "auc": 0.74801,
+              "brier": 0.106442
+            },
+            "delta_ap": 0.007372,
+            "paired_range": [
+              -0.012983,
+              0.029036
+            ],
+            "valid_draws": 200
+          },
+          "solo": {
+            "sets": {
+              "fixed": {
+                "n": 261,
+                "positives": 89,
+                "negatives": 172,
+                "ids_sha256": "0b6b7e12f965e1b5261cbff8502bf17f26d0184ba542c21e46968b2c51304bb2"
+              },
+              "adjustable": {
+                "n": 286,
+                "positives": 93,
+                "negatives": 193,
+                "ids_sha256": "f8b87e1e5b93040c61cda1472f8e7fc148972b175d156bbb88c90e0b5e9010ce"
+              },
+              "overlap": {
+                "n": 210,
+                "positives": 78,
+                "negatives": 132,
+                "ids_sha256": "0cae8dbf04c8093ba60bbf9469cdf825bedc95d9562c500154ddf204c8734026"
+              },
+              "union": {
+                "n": 337,
+                "positives": 104,
+                "negatives": 233,
+                "ids_sha256": "dc6ffdec1ffd0d43085cd9a9aac802edc2ebc7e5077c5221fe4b277e6985f11e"
+              }
+            },
+            "cost": 1061,
+            "missed": 138,
+            "fixed_cost": 1090,
+            "excess": 73,
+            "guard": {
+              "n": 264,
+              "ids_sha256": "5e978d78805c2bc0b2434ce558a7d7dd37997dd3a156604af29126e91110ef64",
+              "additional_misses": 15,
+              "cleared_negatives": 58,
+              "cost": 1093
+            }
+          },
+          "joint": {
+            "sets": {
+              "fixed": {
+                "n": 261,
+                "positives": 89,
+                "negatives": 172,
+                "ids_sha256": "0b6b7e12f965e1b5261cbff8502bf17f26d0184ba542c21e46968b2c51304bb2"
+              },
+              "adjustable": {
+                "n": 129,
+                "positives": 40,
+                "negatives": 89,
+                "ids_sha256": "10c89550f162eec24903dcb6b68be3ac5b0b44e361032ba57daaf9849c97db6f"
+              },
+              "overlap": {
+                "n": 74,
+                "positives": 28,
+                "negatives": 46,
+                "ids_sha256": "935ae8cd581fa2c3026f74d4e8c1334ee091e8d8ca0ac00bf16763169815a362"
+              },
+              "union": {
+                "n": 316,
+                "positives": 101,
+                "negatives": 215,
+                "ids_sha256": "9f6fa6ffc957e79b32aadc9eba05565640ad58420898812ef2c3997adc13b930"
+              }
+            },
+            "cost": 1061,
+            "missed": 141,
+            "fixed_cost": 1090,
+            "excess": 52,
+            "guard": {
+              "n": 264,
+              "ids_sha256": "5e978d78805c2bc0b2434ce558a7d7dd37997dd3a156604af29126e91110ef64",
+              "additional_misses": 12,
+              "cleared_negatives": 40,
+              "cost": 1093
+            }
+          },
+          "budgets": {
+            "10": {
+              "slots": 26,
+              "results": {
+                "lottery": {
+                  "ids_sha256": "74f97bc58eb7a5f9a718ddbc7449158832474905812e695a8d16d3bdc783a14a",
+                  "normal": {
+                    "rescued": 11,
+                    "leaked": 2,
+                    "mean_cost": 1087.38,
+                    "cost": 1094
+                  },
+                  "stress": {
+                    "rescued": 11,
+                    "leaked": 4,
+                    "mean_cost": 1099.26,
+                    "cost": 1106
+                  }
+                },
+                "highest": {
+                  "ids_sha256": "4e807effb78acd4bfd3ce31e096be77cc771b281d981fad048aa8595836b5e3d",
+                  "normal": {
+                    "rescued": 7,
+                    "leaked": 3,
+                    "mean_cost": 1094.4,
+                    "cost": 1104
+                  },
+                  "stress": {
+                    "rescued": 5,
+                    "leaked": 6,
+                    "mean_cost": 1115.22,
+                    "cost": 1124
+                  }
+                },
+                "lowest": {
+                  "ids_sha256": "26aad014e33997ea776c7576bae887651f09f107778b6d3788ce0b32c34ee3b4",
+                  "normal": {
+                    "rescued": 14,
+                    "leaked": 3,
+                    "mean_cost": 1082.02,
+                    "cost": 1097
+                  },
+                  "stress": {
+                    "rescued": 13,
+                    "leaked": 4,
+                    "mean_cost": 1088.62,
+                    "cost": 1104
+                  }
+                },
+                "value": {
+                  "ids_sha256": "be39d5aaee6b4c8d93269a4a7829a6c99a63a60a5618e9002f0d58f7e607c4d9",
+                  "normal": {
+                    "rescued": 18,
+                    "leaked": 0,
+                    "mean_cost": 1073.72,
+                    "cost": 1075
+                  },
+                  "stress": {
+                    "rescued": 15,
+                    "leaked": 1,
+                    "mean_cost": 1085.96,
+                    "cost": 1084
+                  }
+                }
+              }
+            },
+            "25": {
+              "slots": 66,
+              "results": {
+                "lottery": {
+                  "ids_sha256": "6480bead4ea00a5807643d714f4d76323d5297d85df81b1451bbc15e9e9f696b",
+                  "normal": {
+                    "rescued": 34,
+                    "leaked": 5,
+                    "mean_cost": 1076.66,
+                    "cost": 1089
+                  },
+                  "stress": {
+                    "rescued": 29,
+                    "leaked": 12,
+                    "mean_cost": 1109.3,
+                    "cost": 1136
+                  }
+                },
+                "highest": {
+                  "ids_sha256": "6073d26f4fd99df5bbe02f0962b767c6017c482de53210c3a6dc5db6f62158fa",
+                  "normal": {
+                    "rescued": 22,
+                    "leaked": 11,
+                    "mean_cost": 1107.66,
+                    "cost": 1137
+                  },
+                  "stress": {
+                    "rescued": 17,
+                    "leaked": 18,
+                    "mean_cost": 1146.54,
+                    "cost": 1184
+                  }
+                },
+                "lowest": {
+                  "ids_sha256": "489343d76154b2d711930bc315e4326116f4d425448fa581b743602740e9d1c0",
+                  "normal": {
+                    "rescued": 39,
+                    "leaked": 6,
+                    "mean_cost": 1063.9,
+                    "cost": 1090
+                  },
+                  "stress": {
+                    "rescued": 33,
+                    "leaked": 7,
+                    "mean_cost": 1080.04,
+                    "cost": 1102
+                  }
+                },
+                "value": {
+                  "ids_sha256": "f4678f27902eb6def35ff9f0449c4fb78f9aeaa6a4d599a3ffa6ebf88523ac2d",
+                  "normal": {
+                    "rescued": 44,
+                    "leaked": 0,
+                    "mean_cost": 1050.84,
+                    "cost": 1049
+                  },
+                  "stress": {
+                    "rescued": 32,
+                    "leaked": 5,
+                    "mean_cost": 1090.68,
+                    "cost": 1091
+                  }
+                }
+              }
+            },
+            "50": {
+              "slots": 132,
+              "results": {
+                "lottery": {
+                  "ids_sha256": "1a37cbfca5d3dc77e75cf312f10baf80e83d0db392889eb80a234b4512b4a992",
+                  "normal": {
+                    "rescued": 64,
+                    "leaked": 12,
+                    "mean_cost": 1074.88,
+                    "cost": 1101
+                  },
+                  "stress": {
+                    "rescued": 52,
+                    "leaked": 21,
+                    "mean_cost": 1130.92,
+                    "cost": 1167
+                  }
+                },
+                "highest": {
+                  "ids_sha256": "f7cd943829dbb5e861f03a21dc8d37dc13b53da022f6e2fc6ad78ffa5c76158e",
+                  "normal": {
+                    "rescued": 61,
+                    "leaked": 14,
+                    "mean_cost": 1084.02,
+                    "cost": 1116
+                  },
+                  "stress": {
+                    "rescued": 47,
+                    "leaked": 28,
+                    "mean_cost": 1149.54,
+                    "cost": 1214
+                  }
+                },
+                "lowest": {
+                  "ids_sha256": "720957478d2e15151fa52f4557984a877e9c020d69bb2350bba42f35291ec707",
+                  "normal": {
+                    "rescued": 74,
+                    "leaked": 8,
+                    "mean_cost": 1049.88,
+                    "cost": 1067
+                  },
+                  "stress": {
+                    "rescued": 62,
+                    "leaked": 13,
+                    "mean_cost": 1093.68,
+                    "cost": 1109
+                  }
+                },
+                "value": {
+                  "ids_sha256": "730ea0ba91baf2d269f3705e6198ee871f93d94743264547c04b4fbe055b64cf",
+                  "normal": {
+                    "rescued": 80,
+                    "leaked": 0,
+                    "mean_cost": 1022.6,
+                    "cost": 1013
+                  },
+                  "stress": {
+                    "rescued": 55,
+                    "leaked": 18,
+                    "mean_cost": 1120.28,
+                    "cost": 1146
+                  }
+                }
+              }
+            }
+          }
+        },
+        "shift": {
+          "capacity": 276,
+          "diagnostics": {
+            "local": {
+              "ap": 0.222911,
+              "auc": 0.758389,
+              "brier": 0.066209
+            },
+            "score": {
+              "ap": 0.209998,
+              "auc": 0.736493,
+              "brier": 0.067801
+            },
+            "delta_ap": -0.012913,
+            "paired_range": [
+              -0.039419,
+              0.018004
+            ],
+            "valid_draws": 200
+          },
+          "solo": {
+            "sets": {
+              "fixed": {
+                "n": 231,
+                "positives": 47,
+                "negatives": 184,
+                "ids_sha256": "2e2b3a4dfed0b0ee8717092fd5b502da9a3b37cdcceb6c2e8625a0cfc9ab327a"
+              },
+              "adjustable": {
+                "n": 289,
+                "positives": 56,
+                "negatives": 233,
+                "ids_sha256": "4e00ca5e9cdb58077867bedc5fb535bc271f4b7f967653ab158ff2d591a2e4c9"
+              },
+              "overlap": {
+                "n": 203,
+                "positives": 47,
+                "negatives": 156,
+                "ids_sha256": "6d3793084830af22358effa54e536b68cee3b270d83adbf963af16e33a5f4599"
+              },
+              "union": {
+                "n": 317,
+                "positives": 56,
+                "negatives": 261,
+                "ids_sha256": "8243708d7714d6644deb1f3c0a31690c7f873944619839b39242c0a26a9042ac"
+              }
+            },
+            "cost": 603,
+            "missed": 57,
+            "fixed_cost": 580,
+            "excess": 41,
+            "guard": {
+              "n": 276,
+              "ids_sha256": "36e197de5b7a2dd647d03369aa8fc83b6302ae0719cf1b430c4e41a2d82722a5",
+              "additional_misses": 6,
+              "cleared_negatives": 35,
+              "cost": 604
+            }
+          },
+          "joint": {
+            "sets": {
+              "fixed": {
+                "n": 231,
+                "positives": 47,
+                "negatives": 184,
+                "ids_sha256": "2e2b3a4dfed0b0ee8717092fd5b502da9a3b37cdcceb6c2e8625a0cfc9ab327a"
+              },
+              "adjustable": {
+                "n": 116,
+                "positives": 20,
+                "negatives": 96,
+                "ids_sha256": "cabca78a4cc885065b89dcd04f50e62b18defa649ec5ed7adb662c1187d0f14e"
+              },
+              "overlap": {
+                "n": 71,
+                "positives": 15,
+                "negatives": 56,
+                "ids_sha256": "7cea498cb378af9d88ece00cabd8b9876a044367eec499aa2e957f3dfb50b432"
+              },
+              "union": {
+                "n": 276,
+                "positives": 52,
+                "negatives": 224,
+                "ids_sha256": "2d2b0b252d77b4447ac28802bd6bc38ceeafaa2e2a3288bc6efe824e6b37027d"
+              }
+            },
+            "cost": 590,
+            "missed": 61,
+            "fixed_cost": 580,
+            "excess": 0,
+            "guard": {
+              "n": 276,
+              "ids_sha256": "2d2b0b252d77b4447ac28802bd6bc38ceeafaa2e2a3288bc6efe824e6b37027d",
+              "additional_misses": 0,
+              "cleared_negatives": 0,
+              "cost": 590
+            }
+          },
+          "budgets": {
+            "10": {
+              "slots": 27,
+              "results": {
+                "lottery": {
+                  "ids_sha256": "ea2669e4f3e86f1135800b395f6cc2a35317aae77a19da765f209f820debd88c",
+                  "normal": {
+                    "rescued": 19,
+                    "leaked": 0,
+                    "mean_cost": 573.02,
+                    "cost": 571
+                  },
+                  "stress": {
+                    "rescued": 17,
+                    "leaked": 1,
+                    "mean_cost": 579.62,
+                    "cost": 579
+                  }
+                },
+                "highest": {
+                  "ids_sha256": "19608f296cf4a08f7891f67d16c535a0afe9083a1f1b590640f3867476fd05eb",
+                  "normal": {
+                    "rescued": 10,
+                    "leaked": 5,
+                    "mean_cost": 599.08,
+                    "cost": 610
+                  },
+                  "stress": {
+                    "rescued": 10,
+                    "leaked": 6,
+                    "mean_cost": 606.22,
+                    "cost": 616
+                  }
+                },
+                "lowest": {
+                  "ids_sha256": "2576b4c535757a7fbacbf3fbb22ba9150bd5b70fe672b5f36b5cd2dfe565ee7f",
+                  "normal": {
+                    "rescued": 19,
+                    "leaked": 0,
+                    "mean_cost": 569.24,
+                    "cost": 571
+                  },
+                  "stress": {
+                    "rescued": 17,
+                    "leaked": 0,
+                    "mean_cost": 571.64,
+                    "cost": 573
+                  }
+                },
+                "value": {
+                  "ids_sha256": "ef1121efe6d14e4d6d3d5f966ab08a9c1e93c5d238b8ae8bbde62dfacc2d8413",
+                  "normal": {
+                    "rescued": 21,
+                    "leaked": 1,
+                    "mean_cost": 572.12,
+                    "cost": 575
+                  },
+                  "stress": {
+                    "rescued": 18,
+                    "leaked": 3,
+                    "mean_cost": 587.6,
+                    "cost": 590
+                  }
+                }
+              }
+            },
+            "25": {
+              "slots": 69,
+              "results": {
+                "lottery": {
+                  "ids_sha256": "308258fd44fb338b6fd05513ace4b1637efb425e705b72816ce719dd0dd28b0b",
+                  "normal": {
+                    "rescued": 45,
+                    "leaked": 5,
+                    "mean_cost": 559.78,
+                    "cost": 575
+                  },
+                  "stress": {
+                    "rescued": 38,
+                    "leaked": 9,
+                    "mean_cost": 577.66,
+                    "cost": 606
+                  }
+                },
+                "highest": {
+                  "ids_sha256": "554038580fea19f2a9e49cd56052e56c98400cac7b0606469d0b481c51940fe7",
+                  "normal": {
+                    "rescued": 35,
+                    "leaked": 6,
+                    "mean_cost": 579.8,
+                    "cost": 591
+                  },
+                  "stress": {
+                    "rescued": 31,
+                    "leaked": 8,
+                    "mean_cost": 598.94,
+                    "cost": 607
+                  }
+                },
+                "lowest": {
+                  "ids_sha256": "c0389d84c1b47bae76c057ce37c5d3a49d9b99c65c05085d516e3c4ae3ecc44e",
+                  "normal": {
+                    "rescued": 45,
+                    "leaked": 2,
+                    "mean_cost": 549.32,
+                    "cost": 557
+                  },
+                  "stress": {
+                    "rescued": 40,
+                    "leaked": 4,
+                    "mean_cost": 567.02,
+                    "cost": 574
+                  }
+                },
+                "value": {
+                  "ids_sha256": "b9900e0afe1cf47fcf77d73c90a75dc895001a953f40306b2565212d24d6ab74",
+                  "normal": {
+                    "rescued": 50,
+                    "leaked": 1,
+                    "mean_cost": 545.08,
+                    "cost": 546
+                  },
+                  "stress": {
+                    "rescued": 38,
+                    "leaked": 7,
+                    "mean_cost": 585.64,
+                    "cost": 594
+                  }
+                }
+              }
+            },
+            "50": {
+              "slots": 138,
+              "results": {
+                "lottery": {
+                  "ids_sha256": "11b0d46b14136de2953d1019d17bc6df9f6e7b610d84b1509e69893d15dcb3a6",
+                  "normal": {
+                    "rescued": 89,
+                    "leaked": 8,
+                    "mean_cost": 528.68,
+                    "cost": 549
+                  },
+                  "stress": {
+                    "rescued": 78,
+                    "leaked": 14,
+                    "mean_cost": 567.98,
+                    "cost": 596
+                  }
+                },
+                "highest": {
+                  "ids_sha256": "ebf003e5f3b49ec00cf5deade66ccca524f037f513ef3159d24ec026e2b9b492",
+                  "normal": {
+                    "rescued": 84,
+                    "leaked": 6,
+                    "mean_cost": 536.92,
+                    "cost": 542
+                  },
+                  "stress": {
+                    "rescued": 75,
+                    "leaked": 10,
+                    "mean_cost": 578.62,
+                    "cost": 575
+                  }
+                },
+                "lowest": {
+                  "ids_sha256": "b533d644c49f73494691a9818c3c71859b1470dc9c4d66b12278aeaebfb943de",
+                  "normal": {
+                    "rescued": 88,
+                    "leaked": 3,
+                    "mean_cost": 513.92,
+                    "cost": 520
+                  },
+                  "stress": {
+                    "rescued": 76,
+                    "leaked": 8,
+                    "mean_cost": 552.02,
+                    "cost": 562
+                  }
+                },
+                "value": {
+                  "ids_sha256": "fbf82966369e3c9d6fbf6865f65b240d0cfb2800a81b785cd310cd1e0612c04c",
+                  "normal": {
+                    "rescued": 100,
+                    "leaked": 1,
+                    "mean_cost": 495.52,
+                    "cost": 496
+                  },
+                  "stress": {
+                    "rescued": 79,
+                    "leaked": 9,
+                    "mean_cost": 570.64,
+                    "cost": 565
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "freeze_sha256": "790691d112961a0eb83794b11d9e47db5e0c61e21c4dabdc71a3239d4a429b08",
+      "recovery": {
+        "input_sha256": "9c841f467f6a344a39b7ae85b12c48daf78bfe7f37216826205ed66ccba066be",
+        "items": 66,
+        "summary": {
+          "status_only": {
+            "passed": 1,
+            "total": 9,
+            "duplicate_cases": 2,
+            "false_successes": 8
+          },
+          "dedupe_only": {
+            "passed": 3,
+            "total": 9,
+            "duplicate_cases": 0,
+            "false_successes": 6
+          },
+          "verified": {
+            "passed": 9,
+            "total": 9,
+            "duplicate_cases": 0,
+            "false_successes": 0
+          }
+        },
+        "trials": {
+          "repeat": {
+            "status_only": {
+              "action": "skipped",
+              "effects": 1,
+              "matches_request": true,
+              "passed": true
+            },
+            "dedupe_only": {
+              "action": "skipped",
+              "effects": 1,
+              "matches_request": true,
+              "passed": true
+            },
+            "verified": {
+              "action": "verified",
+              "effects": 1,
+              "matches_request": true,
+              "passed": true
+            }
+          },
+          "lost_ack": {
+            "status_only": {
+              "action": "retried",
+              "effects": 2,
+              "matches_request": false,
+              "passed": false
+            },
+            "dedupe_only": {
+              "action": "retried",
+              "effects": 1,
+              "matches_request": true,
+              "passed": true
+            },
+            "verified": {
+              "action": "repaired",
+              "effects": 1,
+              "matches_request": true,
+              "passed": true
+            }
+          },
+          "lost_local_receipt": {
+            "status_only": {
+              "action": "retried",
+              "effects": 2,
+              "matches_request": false,
+              "passed": false
+            },
+            "dedupe_only": {
+              "action": "retried",
+              "effects": 1,
+              "matches_request": true,
+              "passed": true
+            },
+            "verified": {
+              "action": "repaired",
+              "effects": 1,
+              "matches_request": true,
+              "passed": true
+            }
+          },
+          "damaged_file": {
+            "status_only": {
+              "action": "skipped",
+              "effects": 1,
+              "matches_request": false,
+              "passed": false
+            },
+            "dedupe_only": {
+              "action": "skipped",
+              "effects": 1,
+              "matches_request": false,
+              "passed": false
+            },
+            "verified": {
+              "action": "repaired",
+              "effects": 1,
+              "matches_request": true,
+              "passed": true
+            }
+          },
+          "changed_policy": {
+            "status_only": {
+              "action": "skipped",
+              "effects": 1,
+              "matches_request": false,
+              "passed": false
+            },
+            "dedupe_only": {
+              "action": "skipped",
+              "effects": 1,
+              "matches_request": false,
+              "passed": false
+            },
+            "verified": {
+              "action": "blocked",
+              "effects": 1,
+              "matches_request": false,
+              "passed": true
+            }
+          },
+          "changed_ids": {
+            "status_only": {
+              "action": "skipped",
+              "effects": 1,
+              "matches_request": false,
+              "passed": false
+            },
+            "dedupe_only": {
+              "action": "skipped",
+              "effects": 1,
+              "matches_request": false,
+              "passed": false
+            },
+            "verified": {
+              "action": "blocked",
+              "effects": 1,
+              "matches_request": false,
+              "passed": true
+            }
+          },
+          "changed_version": {
+            "status_only": {
+              "action": "skipped",
+              "effects": 1,
+              "matches_request": false,
+              "passed": false
+            },
+            "dedupe_only": {
+              "action": "skipped",
+              "effects": 1,
+              "matches_request": false,
+              "passed": false
+            },
+            "verified": {
+              "action": "blocked",
+              "effects": 1,
+              "matches_request": false,
+              "passed": true
+            }
+          },
+          "receiver_receipt_mismatch": {
+            "status_only": {
+              "action": "skipped",
+              "effects": 1,
+              "matches_request": false,
+              "passed": false
+            },
+            "dedupe_only": {
+              "action": "skipped",
+              "effects": 1,
+              "matches_request": false,
+              "passed": false
+            },
+            "verified": {
+              "action": "blocked",
+              "effects": 1,
+              "matches_request": false,
+              "passed": true
+            }
+          },
+          "receiver_payload_mismatch": {
+            "status_only": {
+              "action": "skipped",
+              "effects": 1,
+              "matches_request": false,
+              "passed": false
+            },
+            "dedupe_only": {
+              "action": "skipped",
+              "effects": 1,
+              "matches_request": false,
+              "passed": false
+            },
+            "verified": {
+              "action": "blocked",
+              "effects": 1,
+              "matches_request": false,
+              "passed": true
+            }
+          }
+        },
+        "ids_sha256": "f4678f27902eb6def35ff9f0449c4fb78f9aeaa6a4d599a3ffa6ebf88523ac2d"
+      }
+    },
+    {
+      "seed": 318,
+      "inputs": {
+        "train": {
+          "devices": 650,
+          "n": 2796,
+          "positives": 416,
+          "cold": 799,
+          "edges": 3324,
+          "first": 100,
+          "matured": 3049,
+          "input_sha256": "7ff2d37b8685f9bd02a3cf117193d2bd483c6f91b4053cebbde0b2681bfd36ae"
+        },
+        "select": {
+          "devices": 380,
+          "n": 1661,
+          "positives": 215,
+          "cold": 454,
+          "edges": 2026,
+          "first": 10101,
+          "matured": 13048,
+          "input_sha256": "8ef57e7138f5b49fa22dd0ef0c3efe812c60aac44f9df7ca7cb1b978f55058d2"
+        },
+        "stable": {
+          "devices": 400,
+          "n": 1784,
+          "positives": 254,
+          "cold": 484,
+          "edges": 2106,
+          "first": 20101,
+          "matured": 23049,
+          "input_sha256": "55f0d2bcbbc0196220111f4b143a14c2e1443fdb62986721274467ae39673cde"
+        },
+        "shift": {
+          "devices": 400,
+          "n": 1778,
+          "positives": 116,
+          "cold": 487,
+          "edges": 2120,
+          "first": 30100,
+          "matured": 33048,
+          "input_sha256": "a7d1addc9f3d3f41232f2263ed33b1544574a7df887e04dc2ca18d02852b45d7"
+        }
+      },
+      "frozen": {
+        "weights": {
+          "local": [
+            -2.1087334041,
+            0.894241644,
+            0.3987643438
+          ],
+          "score": [
+            -2.558889007,
+            0.9158311214,
+            0.393071912,
+            0.3928753114
+          ]
+        },
+        "choices": {
+          "solo": [
+            2600,
+            0
+          ],
+          "joint": [
+            2800,
+            1
+          ]
+        },
+        "percent": 15,
+        "fixed": 3000,
+        "false_negative_cost": 6,
+        "false_positive_cost": 1
+      },
+      "selection": {
+        "12": {
+          "capacity": 199,
+          "fixed": 166,
+          "choices": {
+            "solo": [
+              2800,
+              1
+            ],
+            "joint": [
+              3000,
+              8
+            ]
+          },
+          "solo": {
+            "n": 241,
+            "cost": 894,
+            "excess": 42
+          },
+          "joint": {
+            "n": 197,
+            "cost": 955,
+            "excess": 0
+          }
+        },
+        "15": {
+          "capacity": 249,
+          "fixed": 166,
+          "choices": {
+            "solo": [
+              2600,
+              0
+            ],
+            "joint": [
+              2800,
+              1
+            ]
+          },
+          "solo": {
+            "n": 271,
+            "cost": 896,
+            "excess": 22
+          },
+          "joint": {
+            "n": 241,
+            "cost": 894,
+            "excess": 0
+          },
+          "frontier": [
+            {
+              "cut": 800,
+              "degree": 0,
+              "solo_n": 1110,
+              "solo_cost": 951,
+              "union_n": 1110,
+              "union_cost": 951
+            },
+            {
+              "cut": 800,
+              "degree": 1,
+              "solo_n": 877,
+              "solo_cost": 949,
+              "union_n": 931,
+              "union_cost": 905
+            },
+            {
+              "cut": 800,
+              "degree": 3,
+              "solo_n": 543,
+              "solo_cost": 993,
+              "union_n": 646,
+              "union_cost": 879
+            },
+            {
+              "cut": 800,
+              "degree": 5,
+              "solo_n": 354,
+              "solo_cost": 1049,
+              "union_n": 478,
+              "union_cost": 879
+            },
+            {
+              "cut": 800,
+              "degree": 8,
+              "solo_n": 197,
+              "solo_cost": 1186,
+              "union_n": 342,
+              "union_cost": 974
+            },
+            {
+              "cut": 1000,
+              "degree": 0,
+              "solo_n": 939,
+              "solo_cost": 857,
+              "union_n": 939,
+              "union_cost": 857
+            },
+            {
+              "cut": 1000,
+              "degree": 1,
+              "solo_n": 752,
+              "solo_cost": 880,
+              "union_n": 806,
+              "union_cost": 836
+            },
+            {
+              "cut": 1000,
+              "degree": 3,
+              "solo_n": 484,
+              "solo_cost": 962,
+              "union_n": 587,
+              "union_cost": 848
+            },
+            {
+              "cut": 1000,
+              "degree": 5,
+              "solo_n": 319,
+              "solo_cost": 1028,
+              "union_n": 443,
+              "union_cost": 858
+            },
+            {
+              "cut": 1000,
+              "degree": 8,
+              "solo_n": 176,
+              "solo_cost": 1172,
+              "union_n": 321,
+              "union_cost": 960
+            },
+            {
+              "cut": 1200,
+              "degree": 0,
+              "solo_n": 807,
+              "solo_cost": 795,
+              "union_n": 807,
+              "union_cost": 795
+            },
+            {
+              "cut": 1200,
+              "degree": 1,
+              "solo_n": 649,
+              "solo_cost": 826,
+              "union_n": 703,
+              "union_cost": 782
+            },
+            {
+              "cut": 1200,
+              "degree": 3,
+              "solo_n": 428,
+              "solo_cost": 927,
+              "union_n": 531,
+              "union_cost": 813
+            },
+            {
+              "cut": 1200,
+              "degree": 5,
+              "solo_n": 282,
+              "solo_cost": 1005,
+              "union_n": 406,
+              "union_cost": 835
+            },
+            {
+              "cut": 1200,
+              "degree": 8,
+              "solo_n": 154,
+              "solo_cost": 1150,
+              "union_n": 299,
+              "union_cost": 938
+            },
+            {
+              "cut": 1400,
+              "degree": 0,
+              "solo_n": 712,
+              "solo_cost": 784,
+              "union_n": 712,
+              "union_cost": 784
+            },
+            {
+              "cut": 1400,
+              "degree": 1,
+              "solo_n": 580,
+              "solo_cost": 827,
+              "union_n": 634,
+              "union_cost": 783
+            },
+            {
+              "cut": 1400,
+              "degree": 3,
+              "solo_n": 385,
+              "solo_cost": 933,
+              "union_n": 488,
+              "union_cost": 819
+            },
+            {
+              "cut": 1400,
+              "degree": 5,
+              "solo_n": 256,
+              "solo_cost": 1021,
+              "union_n": 380,
+              "union_cost": 851
+            },
+            {
+              "cut": 1400,
+              "degree": 8,
+              "solo_n": 140,
+              "solo_cost": 1157,
+              "union_n": 285,
+              "union_cost": 945
+            },
+            {
+              "cut": 1600,
+              "degree": 0,
+              "solo_n": 624,
+              "solo_cost": 759,
+              "union_n": 624,
+              "union_cost": 759
+            },
+            {
+              "cut": 1600,
+              "degree": 1,
+              "solo_n": 514,
+              "solo_cost": 803,
+              "union_n": 568,
+              "union_cost": 759
+            },
+            {
+              "cut": 1600,
+              "degree": 3,
+              "solo_n": 352,
+              "solo_cost": 921,
+              "union_n": 455,
+              "union_cost": 807
+            },
+            {
+              "cut": 1600,
+              "degree": 5,
+              "solo_n": 237,
+              "solo_cost": 1002,
+              "union_n": 361,
+              "union_cost": 832
+            },
+            {
+              "cut": 1600,
+              "degree": 8,
+              "solo_n": 128,
+              "solo_cost": 1145,
+              "union_n": 273,
+              "union_cost": 933
+            },
+            {
+              "cut": 1800,
+              "degree": 0,
+              "solo_n": 526,
+              "solo_cost": 766,
+              "union_n": 526,
+              "union_cost": 766
+            },
+            {
+              "cut": 1800,
+              "degree": 1,
+              "solo_n": 445,
+              "solo_cost": 818,
+              "union_n": 499,
+              "union_cost": 774
+            },
+            {
+              "cut": 1800,
+              "degree": 3,
+              "solo_n": 309,
+              "solo_cost": 927,
+              "union_n": 412,
+              "union_cost": 813
+            },
+            {
+              "cut": 1800,
+              "degree": 5,
+              "solo_n": 216,
+              "solo_cost": 1002,
+              "union_n": 340,
+              "union_cost": 832
+            },
+            {
+              "cut": 1800,
+              "degree": 8,
+              "solo_n": 117,
+              "solo_cost": 1155,
+              "union_n": 262,
+              "union_cost": 943
+            },
+            {
+              "cut": 2000,
+              "degree": 0,
+              "solo_n": 442,
+              "solo_cost": 801,
+              "union_n": 442,
+              "union_cost": 801
+            },
+            {
+              "cut": 2000,
+              "degree": 1,
+              "solo_n": 381,
+              "solo_cost": 845,
+              "union_n": 435,
+              "union_cost": 801
+            },
+            {
+              "cut": 2000,
+              "degree": 3,
+              "solo_n": 270,
+              "solo_cost": 951,
+              "union_n": 373,
+              "union_cost": 837
+            },
+            {
+              "cut": 2000,
+              "degree": 5,
+              "solo_n": 190,
+              "solo_cost": 1025,
+              "union_n": 314,
+              "union_cost": 855
+            },
+            {
+              "cut": 2000,
+              "degree": 8,
+              "solo_n": 104,
+              "solo_cost": 1156,
+              "union_n": 249,
+              "union_cost": 944
+            },
+            {
+              "cut": 2200,
+              "degree": 0,
+              "solo_n": 373,
+              "solo_cost": 802,
+              "union_n": 375,
+              "union_cost": 804
+            },
+            {
+              "cut": 2200,
+              "degree": 1,
+              "solo_n": 321,
+              "solo_cost": 848,
+              "union_n": 375,
+              "union_cost": 804
+            },
+            {
+              "cut": 2200,
+              "degree": 3,
+              "solo_n": 226,
+              "solo_cost": 956,
+              "union_n": 329,
+              "union_cost": 842
+            },
+            {
+              "cut": 2200,
+              "degree": 5,
+              "solo_n": 162,
+              "solo_cost": 1025,
+              "union_n": 286,
+              "union_cost": 855
+            },
+            {
+              "cut": 2200,
+              "degree": 8,
+              "solo_n": 88,
+              "solo_cost": 1147,
+              "union_n": 233,
+              "union_cost": 935
+            },
+            {
+              "cut": 2400,
+              "degree": 0,
+              "solo_n": 304,
+              "solo_cost": 852,
+              "union_n": 320,
+              "union_cost": 854
+            },
+            {
+              "cut": 2400,
+              "degree": 1,
+              "solo_n": 266,
+              "solo_cost": 898,
+              "union_n": 320,
+              "union_cost": 854
+            },
+            {
+              "cut": 2400,
+              "degree": 3,
+              "solo_n": 192,
+              "solo_cost": 985,
+              "union_n": 295,
+              "union_cost": 871
+            },
+            {
+              "cut": 2400,
+              "degree": 5,
+              "solo_n": 144,
+              "solo_cost": 1049,
+              "union_n": 268,
+              "union_cost": 879
+            },
+            {
+              "cut": 2400,
+              "degree": 8,
+              "solo_n": 77,
+              "solo_cost": 1157,
+              "union_n": 222,
+              "union_cost": 945
+            },
+            {
+              "cut": 2600,
+              "degree": 0,
+              "solo_n": 249,
+              "solo_cost": 895,
+              "union_n": 271,
+              "union_cost": 896
+            },
+            {
+              "cut": 2600,
+              "degree": 1,
+              "solo_n": 217,
+              "solo_cost": 940,
+              "union_n": 271,
+              "union_cost": 896
+            },
+            {
+              "cut": 2600,
+              "degree": 3,
+              "solo_n": 156,
+              "solo_cost": 1026,
+              "union_n": 259,
+              "union_cost": 912
+            },
+            {
+              "cut": 2600,
+              "degree": 5,
+              "solo_n": 116,
+              "solo_cost": 1084,
+              "union_n": 240,
+              "union_cost": 914
+            },
+            {
+              "cut": 2600,
+              "degree": 8,
+              "solo_n": 66,
+              "solo_cost": 1160,
+              "union_n": 211,
+              "union_cost": 948
+            },
+            {
+              "cut": 2800,
+              "degree": 0,
+              "solo_n": 211,
+              "solo_cost": 913,
+              "union_n": 241,
+              "union_cost": 894
+            },
+            {
+              "cut": 2800,
+              "degree": 1,
+              "solo_n": 184,
+              "solo_cost": 942,
+              "union_n": 241,
+              "union_cost": 894
+            },
+            {
+              "cut": 2800,
+              "degree": 3,
+              "solo_n": 134,
+              "solo_cost": 1018,
+              "union_n": 237,
+              "union_cost": 904
+            },
+            {
+              "cut": 2800,
+              "degree": 5,
+              "solo_n": 102,
+              "solo_cost": 1084,
+              "union_n": 226,
+              "union_cost": 914
+            },
+            {
+              "cut": 2800,
+              "degree": 8,
+              "solo_n": 57,
+              "solo_cost": 1158,
+              "union_n": 202,
+              "union_cost": 946
+            },
+            {
+              "cut": 3000,
+              "degree": 0,
+              "solo_n": 178,
+              "solo_cost": 957,
+              "union_n": 219,
+              "union_cost": 935
+            },
+            {
+              "cut": 3000,
+              "degree": 1,
+              "solo_n": 156,
+              "solo_cost": 977,
+              "union_n": 219,
+              "union_cost": 935
+            },
+            {
+              "cut": 3000,
+              "degree": 3,
+              "solo_n": 116,
+              "solo_cost": 1049,
+              "union_n": 219,
+              "union_cost": 935
+            },
+            {
+              "cut": 3000,
+              "degree": 5,
+              "solo_n": 90,
+              "solo_cost": 1107,
+              "union_n": 214,
+              "union_cost": 937
+            },
+            {
+              "cut": 3000,
+              "degree": 8,
+              "solo_n": 52,
+              "solo_cost": 1167,
+              "union_n": 197,
+              "union_cost": 955
+            },
+            {
+              "cut": 3200,
+              "degree": 0,
+              "solo_n": 159,
+              "solo_cost": 973,
+              "union_n": 209,
+              "union_cost": 946
+            },
+            {
+              "cut": 3200,
+              "degree": 1,
+              "solo_n": 140,
+              "solo_cost": 989,
+              "union_n": 209,
+              "union_cost": 946
+            },
+            {
+              "cut": 3200,
+              "degree": 3,
+              "solo_n": 106,
+              "solo_cost": 1060,
+              "union_n": 209,
+              "union_cost": 946
+            },
+            {
+              "cut": 3200,
+              "degree": 5,
+              "solo_n": 83,
+              "solo_cost": 1121,
+              "union_n": 207,
+              "union_cost": 951
+            },
+            {
+              "cut": 3200,
+              "degree": 8,
+              "solo_n": 48,
+              "solo_cost": 1170,
+              "union_n": 193,
+              "union_cost": 958
+            },
+            {
+              "cut": 3400,
+              "degree": 0,
+              "solo_n": 138,
+              "solo_cost": 1015,
+              "union_n": 199,
+              "union_cost": 971
+            },
+            {
+              "cut": 3400,
+              "degree": 1,
+              "solo_n": 122,
+              "solo_cost": 1034,
+              "union_n": 199,
+              "union_cost": 971
+            },
+            {
+              "cut": 3400,
+              "degree": 3,
+              "solo_n": 94,
+              "solo_cost": 1097,
+              "union_n": 199,
+              "union_cost": 971
+            },
+            {
+              "cut": 3400,
+              "degree": 5,
+              "solo_n": 74,
+              "solo_cost": 1147,
+              "union_n": 198,
+              "union_cost": 977
+            },
+            {
+              "cut": 3400,
+              "degree": 8,
+              "solo_n": 42,
+              "solo_cost": 1192,
+              "union_n": 187,
+              "union_cost": 980
+            },
+            {
+              "cut": 3600,
+              "degree": 0,
+              "solo_n": 116,
+              "solo_cost": 1070,
+              "union_n": 185,
+              "union_cost": 999
+            },
+            {
+              "cut": 3600,
+              "degree": 1,
+              "solo_n": 101,
+              "solo_cost": 1090,
+              "union_n": 185,
+              "union_cost": 999
+            },
+            {
+              "cut": 3600,
+              "degree": 3,
+              "solo_n": 78,
+              "solo_cost": 1130,
+              "union_n": 185,
+              "union_cost": 999
+            },
+            {
+              "cut": 3600,
+              "degree": 5,
+              "solo_n": 61,
+              "solo_cost": 1169,
+              "union_n": 185,
+              "union_cost": 999
+            },
+            {
+              "cut": 3600,
+              "degree": 8,
+              "solo_n": 33,
+              "solo_cost": 1211,
+              "union_n": 178,
+              "union_cost": 999
+            },
+            {
+              "cut": 3800,
+              "degree": 0,
+              "solo_n": 95,
+              "solo_cost": 1070,
+              "union_n": 175,
+              "union_cost": 996
+            },
+            {
+              "cut": 3800,
+              "degree": 1,
+              "solo_n": 81,
+              "solo_cost": 1091,
+              "union_n": 175,
+              "union_cost": 996
+            },
+            {
+              "cut": 3800,
+              "degree": 3,
+              "solo_n": 64,
+              "solo_cost": 1130,
+              "union_n": 175,
+              "union_cost": 996
+            },
+            {
+              "cut": 3800,
+              "degree": 5,
+              "solo_n": 50,
+              "solo_cost": 1172,
+              "union_n": 175,
+              "union_cost": 996
+            },
+            {
+              "cut": 3800,
+              "degree": 8,
+              "solo_n": 29,
+              "solo_cost": 1207,
+              "union_n": 174,
+              "union_cost": 995
+            },
+            {
+              "cut": 4000,
+              "degree": 0,
+              "solo_n": 85,
+              "solo_cost": 1074,
+              "union_n": 170,
+              "union_cost": 991
+            },
+            {
+              "cut": 4000,
+              "degree": 1,
+              "solo_n": 71,
+              "solo_cost": 1095,
+              "union_n": 170,
+              "union_cost": 991
+            },
+            {
+              "cut": 4000,
+              "degree": 3,
+              "solo_n": 57,
+              "solo_cost": 1130,
+              "union_n": 170,
+              "union_cost": 991
+            },
+            {
+              "cut": 4000,
+              "degree": 5,
+              "solo_n": 43,
+              "solo_cost": 1172,
+              "union_n": 170,
+              "union_cost": 991
+            },
+            {
+              "cut": 4000,
+              "degree": 8,
+              "solo_n": 25,
+              "solo_cost": 1203,
+              "union_n": 170,
+              "union_cost": 991
+            },
+            {
+              "cut": 4200,
+              "degree": 0,
+              "solo_n": 71,
+              "solo_cost": 1095,
+              "union_n": 167,
+              "union_cost": 995
+            },
+            {
+              "cut": 4200,
+              "degree": 1,
+              "solo_n": 59,
+              "solo_cost": 1118,
+              "union_n": 167,
+              "union_cost": 995
+            },
+            {
+              "cut": 4200,
+              "degree": 3,
+              "solo_n": 48,
+              "solo_cost": 1149,
+              "union_n": 167,
+              "union_cost": 995
+            },
+            {
+              "cut": 4200,
+              "degree": 5,
+              "solo_n": 37,
+              "solo_cost": 1180,
+              "union_n": 167,
+              "union_cost": 995
+            },
+            {
+              "cut": 4200,
+              "degree": 8,
+              "solo_n": 20,
+              "solo_cost": 1205,
+              "union_n": 167,
+              "union_cost": 995
+            },
+            {
+              "cut": 10000,
+              "degree": 0,
+              "solo_n": 0,
+              "solo_cost": 1290,
+              "union_n": 166,
+              "union_cost": 994
+            },
+            {
+              "cut": 10000,
+              "degree": 1,
+              "solo_n": 0,
+              "solo_cost": 1290,
+              "union_n": 166,
+              "union_cost": 994
+            },
+            {
+              "cut": 10000,
+              "degree": 3,
+              "solo_n": 0,
+              "solo_cost": 1290,
+              "union_n": 166,
+              "union_cost": 994
+            },
+            {
+              "cut": 10000,
+              "degree": 5,
+              "solo_n": 0,
+              "solo_cost": 1290,
+              "union_n": 166,
+              "union_cost": 994
+            },
+            {
+              "cut": 10000,
+              "degree": 8,
+              "solo_n": 0,
+              "solo_cost": 1290,
+              "union_n": 166,
+              "union_cost": 994
+            }
+          ]
+        },
+        "18": {
+          "capacity": 298,
+          "fixed": 166,
+          "choices": {
+            "solo": [
+              2600,
+              0
+            ],
+            "joint": [
+              2200,
+              5
+            ]
+          },
+          "solo": {
+            "n": 271,
+            "cost": 896,
+            "excess": 0
+          },
+          "joint": {
+            "n": 286,
+            "cost": 855,
+            "excess": 0
+          }
+        },
+        "24": {
+          "capacity": 398,
+          "fixed": 166,
+          "choices": {
+            "solo": [
+              2200,
+              0
+            ],
+            "joint": [
+              2200,
+              1
+            ]
+          },
+          "solo": {
+            "n": 375,
+            "cost": 804,
+            "excess": 0
+          },
+          "joint": {
+            "n": 375,
+            "cost": 804,
+            "excess": 0
+          }
+        }
+      },
+      "windows": {
+        "stable": {
+          "capacity": 267,
+          "diagnostics": {
+            "local": {
+              "ap": 0.400988,
+              "auc": 0.779871,
+              "brier": 0.104501
+            },
+            "score": {
+              "ap": 0.42035,
+              "auc": 0.785676,
+              "brier": 0.102987
+            },
+            "delta_ap": 0.019362,
+            "paired_range": [
+              -0.004227,
+              0.038079
+            ],
+            "valid_draws": 200
+          },
+          "solo": {
+            "sets": {
+              "fixed": {
+                "n": 206,
+                "positives": 90,
+                "negatives": 116,
+                "ids_sha256": "9babb24e8c07e86528a140fe16f0e55db37fa70ef605772142365315cc99d6cd"
+              },
+              "adjustable": {
+                "n": 303,
+                "positives": 117,
+                "negatives": 186,
+                "ids_sha256": "373fdb3edbe7bbba67a72a8ce8ef1210f1884f630a16a70551962c704c9b048f"
+              },
+              "overlap": {
+                "n": 192,
+                "positives": 85,
+                "negatives": 107,
+                "ids_sha256": "84e96fe8618e0bbe53e619b9f8217e422f35a2e1afd8a187f54efcf785963d44"
+              },
+              "union": {
+                "n": 317,
+                "positives": 122,
+                "negatives": 195,
+                "ids_sha256": "31a838bfb028074eab1d76cd6751b74adf8567752e148e7c6229242ee0cf90c9"
+              }
+            },
+            "cost": 987,
+            "missed": 132,
+            "fixed_cost": 1100,
+            "excess": 50,
+            "guard": {
+              "n": 267,
+              "ids_sha256": "96a27dcfd1ded3f48b30b292a3ed9246e85c11b7d2845e2ea0d8318d6c9fde89",
+              "additional_misses": 13,
+              "cleared_negatives": 37,
+              "cost": 1028
+            }
+          },
+          "joint": {
+            "sets": {
+              "fixed": {
+                "n": 206,
+                "positives": 90,
+                "negatives": 116,
+                "ids_sha256": "9babb24e8c07e86528a140fe16f0e55db37fa70ef605772142365315cc99d6cd"
+              },
+              "adjustable": {
+                "n": 227,
+                "positives": 91,
+                "negatives": 136,
+                "ids_sha256": "7fd1162a01e653d5e34584a7e7b59fd4d78a09d1a639a31539f856a974589c99"
+              },
+              "overlap": {
+                "n": 154,
+                "positives": 69,
+                "negatives": 85,
+                "ids_sha256": "d948f3f41fc20630f50fc9d26ed8060623825d24babfc64579a81fc4b2b7d544"
+              },
+              "union": {
+                "n": 279,
+                "positives": 112,
+                "negatives": 167,
+                "ids_sha256": "70d2a1e6a5e2a6ad7eacc806d434dc3cac1ef1c5084651489ec4702f86da91b0"
+              }
+            },
+            "cost": 1019,
+            "missed": 142,
+            "fixed_cost": 1100,
+            "excess": 12,
+            "guard": {
+              "n": 267,
+              "ids_sha256": "96a27dcfd1ded3f48b30b292a3ed9246e85c11b7d2845e2ea0d8318d6c9fde89",
+              "additional_misses": 3,
+              "cleared_negatives": 9,
+              "cost": 1028
+            }
+          },
+          "budgets": {
+            "10": {
+              "slots": 26,
+              "results": {
+                "lottery": {
+                  "ids_sha256": "3f5347ccf277f86d2cebf6c40bea3dd56067ad4c8db08782f6038ac78ac0950d",
+                  "normal": {
+                    "rescued": 13,
+                    "leaked": 2,
+                    "mean_cost": 1021.42,
+                    "cost": 1027
+                  },
+                  "stress": {
+                    "rescued": 11,
+                    "leaked": 4,
+                    "mean_cost": 1034.26,
+                    "cost": 1041
+                  }
+                },
+                "highest": {
+                  "ids_sha256": "dded01be6f323d2b7ee16357cf181e21954306cddfcf4f619f8e4e3913b9c2b4",
+                  "normal": {
+                    "rescued": 3,
+                    "leaked": 4,
+                    "mean_cost": 1042.26,
+                    "cost": 1049
+                  },
+                  "stress": {
+                    "rescued": 2,
+                    "leaked": 7,
+                    "mean_cost": 1060.86,
+                    "cost": 1068
+                  }
+                },
+                "lowest": {
+                  "ids_sha256": "4c44afe1db031f88dba2b057923906a188db099e925dd964b47e50b453847132",
+                  "normal": {
+                    "rescued": 15,
+                    "leaked": 1,
+                    "mean_cost": 1021.56,
+                    "cost": 1019
+                  },
+                  "stress": {
+                    "rescued": 14,
+                    "leaked": 1,
+                    "mean_cost": 1028.94,
+                    "cost": 1020
+                  }
+                },
+                "value": {
+                  "ids_sha256": "8c679769958d9241a13d6a1b407ad55ce5f234d0906b35414852f53a96c795b1",
+                  "normal": {
+                    "rescued": 18,
+                    "leaked": 0,
+                    "mean_cost": 1012.2,
+                    "cost": 1010
+                  },
+                  "stress": {
+                    "rescued": 14,
+                    "leaked": 1,
+                    "mean_cost": 1028.94,
+                    "cost": 1020
+                  }
+                }
+              }
+            },
+            "25": {
+              "slots": 66,
+              "results": {
+                "lottery": {
+                  "ids_sha256": "18eecfb825c29bb2fdd680f274f30f6cad03577300c98b4392b89c76f6d2a152",
+                  "normal": {
+                    "rescued": 30,
+                    "leaked": 6,
+                    "mean_cost": 1023.64,
+                    "cost": 1034
+                  },
+                  "stress": {
+                    "rescued": 27,
+                    "leaked": 10,
+                    "mean_cost": 1049.62,
+                    "cost": 1061
+                  }
+                },
+                "highest": {
+                  "ids_sha256": "e2c6f8d0eb560b80ad45857e27e25251553c19553d18c3dd16d7842707495120",
+                  "normal": {
+                    "rescued": 19,
+                    "leaked": 8,
+                    "mean_cost": 1049.14,
+                    "cost": 1057
+                  },
+                  "stress": {
+                    "rescued": 16,
+                    "leaked": 16,
+                    "mean_cost": 1089.52,
+                    "cost": 1108
+                  }
+                },
+                "lowest": {
+                  "ids_sha256": "d78e6ee94b8ea70cf0c9edc9634ed0dd12e686bf807101bdca2e6ae8ea14fa8f",
+                  "normal": {
+                    "rescued": 41,
+                    "leaked": 1,
+                    "mean_cost": 1006.92,
+                    "cost": 993
+                  },
+                  "stress": {
+                    "rescued": 34,
+                    "leaked": 2,
+                    "mean_cost": 1028.34,
+                    "cost": 1006
+                  }
+                },
+                "value": {
+                  "ids_sha256": "fefeb6d5c7dd41e208fe335c66813e53a5e02bc5f09b7b5d013a11f36bbb0a1e",
+                  "normal": {
+                    "rescued": 43,
+                    "leaked": 2,
+                    "mean_cost": 992.8,
+                    "cost": 997
+                  },
+                  "stress": {
+                    "rescued": 32,
+                    "leaked": 6,
+                    "mean_cost": 1041.64,
+                    "cost": 1032
+                  }
+                }
+              }
+            },
+            "50": {
+              "slots": 133,
+              "results": {
+                "lottery": {
+                  "ids_sha256": "c20fc143bdbb6e64a44e9910f73d25782e2f80e79a17df58201c2ed8465ad0f5",
+                  "normal": {
+                    "rescued": 70,
+                    "leaked": 10,
+                    "mean_cost": 1004.84,
+                    "cost": 1018
+                  },
+                  "stress": {
+                    "rescued": 60,
+                    "leaked": 16,
+                    "mean_cost": 1059.92,
+                    "cost": 1064
+                  }
+                },
+                "highest": {
+                  "ids_sha256": "657c2706eb5a0abc2503d10710d2fa4ef8e93add7c52bfc3c72cad2aac7e57a6",
+                  "normal": {
+                    "rescued": 46,
+                    "leaked": 13,
+                    "mean_cost": 1046.44,
+                    "cost": 1060
+                  },
+                  "stress": {
+                    "rescued": 41,
+                    "leaked": 24,
+                    "mean_cost": 1126.42,
+                    "cost": 1131
+                  }
+                },
+                "lowest": {
+                  "ids_sha256": "2a4eeb7c42073a08505e26f2587a2a9e90a326de45b541d578d2f146dc3bd2c9",
+                  "normal": {
+                    "rescued": 83,
+                    "leaked": 5,
+                    "mean_cost": 984.92,
+                    "cost": 975
+                  },
+                  "stress": {
+                    "rescued": 71,
+                    "leaked": 10,
+                    "mean_cost": 1035.98,
+                    "cost": 1017
+                  }
+                },
+                "value": {
+                  "ids_sha256": "7f524e6c7fb7a3faa4267e3646c36f01f43d9cb14f111582052d2b71f14475e7",
+                  "normal": {
+                    "rescued": 73,
+                    "leaked": 3,
+                    "mean_cost": 969.44,
+                    "cost": 973
+                  },
+                  "stress": {
+                    "rescued": 57,
+                    "leaked": 16,
+                    "mean_cost": 1083.86,
+                    "cost": 1067
+                  }
+                }
+              }
+            }
+          }
+        },
+        "shift": {
+          "capacity": 266,
+          "diagnostics": {
+            "local": {
+              "ap": 0.282866,
+              "auc": 0.775701,
+              "brier": 0.061819
+            },
+            "score": {
+              "ap": 0.247755,
+              "auc": 0.760859,
+              "brier": 0.064173
+            },
+            "delta_ap": -0.035111,
+            "paired_range": [
+              -0.064066,
+              -0.006639
+            ],
+            "valid_draws": 200
+          },
+          "solo": {
+            "sets": {
+              "fixed": {
+                "n": 149,
+                "positives": 47,
+                "negatives": 102,
+                "ids_sha256": "8e01733798ff013373b7fcd1b9df9d58928f35fe399551843568b2cf8cbc08a5"
+              },
+              "adjustable": {
+                "n": 259,
+                "positives": 56,
+                "negatives": 203,
+                "ids_sha256": "26c3b036400b647346488d1d5db151348247f50b9c89fa0d4381527f204f7a07"
+              },
+              "overlap": {
+                "n": 135,
+                "positives": 45,
+                "negatives": 90,
+                "ids_sha256": "63d0d286de7d826fb3766c343b57f382116ab9a8d02a1bb0297978e81084d177"
+              },
+              "union": {
+                "n": 273,
+                "positives": 58,
+                "negatives": 215,
+                "ids_sha256": "270b7749cb0c7132d5612e0ea355acb48e03bde5767879a5afa92acb1d40f369"
+              }
+            },
+            "cost": 563,
+            "missed": 58,
+            "fixed_cost": 516,
+            "excess": 7,
+            "guard": {
+              "n": 266,
+              "ids_sha256": "abcd6a820cf704f30b7f3318aa361c8d4a4150a5c677a78dfeae5d32cd4a4759",
+              "additional_misses": 0,
+              "cleared_negatives": 7,
+              "cost": 556
+            }
+          },
+          "joint": {
+            "sets": {
+              "fixed": {
+                "n": 149,
+                "positives": 47,
+                "negatives": 102,
+                "ids_sha256": "8e01733798ff013373b7fcd1b9df9d58928f35fe399551843568b2cf8cbc08a5"
+              },
+              "adjustable": {
+                "n": 200,
+                "positives": 44,
+                "negatives": 156,
+                "ids_sha256": "462ea40b7ab477d518a8978ec2cd72c67b1d9ef0c09d5ce92adf4eed00ce9054"
+              },
+              "overlap": {
+                "n": 110,
+                "positives": 35,
+                "negatives": 75,
+                "ids_sha256": "1916836aa84019e701e53ad8a51b2b201d4bfa59767945d25cf613b59b00f45f"
+              },
+              "union": {
+                "n": 239,
+                "positives": 56,
+                "negatives": 183,
+                "ids_sha256": "73fe5120159f8fd3a03bb3b7b73164138373a448c224704927b7c3cb167803c3"
+              }
+            },
+            "cost": 543,
+            "missed": 60,
+            "fixed_cost": 516,
+            "excess": 0,
+            "guard": {
+              "n": 239,
+              "ids_sha256": "73fe5120159f8fd3a03bb3b7b73164138373a448c224704927b7c3cb167803c3",
+              "additional_misses": 0,
+              "cleared_negatives": 0,
+              "cost": 543
+            }
+          },
+          "budgets": {
+            "10": {
+              "slots": 23,
+              "results": {
+                "lottery": {
+                  "ids_sha256": "0121d6ecd5a91c3cf5008d68a4d11921e68caf550f457a5228d1d3973cc3cba1",
+                  "normal": {
+                    "rescued": 17,
+                    "leaked": 3,
+                    "mean_cost": 532.7,
+                    "cost": 544
+                  },
+                  "stress": {
+                    "rescued": 14,
+                    "leaked": 3,
+                    "mean_cost": 535.34,
+                    "cost": 547
+                  }
+                },
+                "highest": {
+                  "ids_sha256": "eeb3a317cbae14bf251ce286f067c15222d532a9860c27b2fe569170a5c9ca6e",
+                  "normal": {
+                    "rescued": 11,
+                    "leaked": 1,
+                    "mean_cost": 546.1,
+                    "cost": 538
+                  },
+                  "stress": {
+                    "rescued": 9,
+                    "leaked": 2,
+                    "mean_cost": 553.96,
+                    "cost": 546
+                  }
+                },
+                "lowest": {
+                  "ids_sha256": "349f520be3cd2ef5f19f02202c38a3bb848e7cb1caed58aabdcc66d93b08ce23",
+                  "normal": {
+                    "rescued": 14,
+                    "leaked": 0,
+                    "mean_cost": 534.68,
+                    "cost": 529
+                  },
+                  "stress": {
+                    "rescued": 10,
+                    "leaked": 0,
+                    "mean_cost": 543.32,
+                    "cost": 533
+                  }
+                },
+                "value": {
+                  "ids_sha256": "359d8e49735e36fe7b8355c1c04d7d1b01fc6946a8573b88a20871d16c1b77df",
+                  "normal": {
+                    "rescued": 14,
+                    "leaked": 0,
+                    "mean_cost": 529.96,
+                    "cost": 529
+                  },
+                  "stress": {
+                    "rescued": 7,
+                    "leaked": 0,
+                    "mean_cost": 545.98,
+                    "cost": 536
+                  }
+                }
+              }
+            },
+            "25": {
+              "slots": 59,
+              "results": {
+                "lottery": {
+                  "ids_sha256": "f3905763c2963a6683ee0a77f5cb84c170fdb41796204ea560bed08ad4de02b0",
+                  "normal": {
+                    "rescued": 39,
+                    "leaked": 4,
+                    "mean_cost": 521.84,
+                    "cost": 528
+                  },
+                  "stress": {
+                    "rescued": 33,
+                    "leaked": 5,
+                    "mean_cost": 534.8,
+                    "cost": 540
+                  }
+                },
+                "highest": {
+                  "ids_sha256": "f03e2fc9154c48593d2bdad67823bebaeacb9367282cb2ea59e128ee507381d3",
+                  "normal": {
+                    "rescued": 28,
+                    "leaked": 4,
+                    "mean_cost": 542.88,
+                    "cost": 539
+                  },
+                  "stress": {
+                    "rescued": 24,
+                    "leaked": 5,
+                    "mean_cost": 564.06,
+                    "cost": 549
+                  }
+                },
+                "lowest": {
+                  "ids_sha256": "fe08b995ef48affd69292830fd420100959b03726beb87ed7f3c0216a3dc174c",
+                  "normal": {
+                    "rescued": 40,
+                    "leaked": 0,
+                    "mean_cost": 512.5,
+                    "cost": 503
+                  },
+                  "stress": {
+                    "rescued": 31,
+                    "leaked": 0,
+                    "mean_cost": 529.48,
+                    "cost": 512
+                  }
+                },
+                "value": {
+                  "ids_sha256": "b8707d260185e173f76c0e58710d2ab49b04e354c1b5599a4d77bd9817a697da",
+                  "normal": {
+                    "rescued": 46,
+                    "leaked": 0,
+                    "mean_cost": 499.16,
+                    "cost": 497
+                  },
+                  "stress": {
+                    "rescued": 31,
+                    "leaked": 1,
+                    "mean_cost": 526.82,
+                    "cost": 518
+                  }
+                }
+              }
+            },
+            "50": {
+              "slots": 119,
+              "results": {
+                "lottery": {
+                  "ids_sha256": "870f0b36d25df373a9c740fcbac9d17f21deff33af10a93c6984a12bd1e35326",
+                  "normal": {
+                    "rescued": 75,
+                    "leaked": 6,
+                    "mean_cost": 504.02,
+                    "cost": 504
+                  },
+                  "stress": {
+                    "rescued": 62,
+                    "leaked": 9,
+                    "mean_cost": 533.9,
+                    "cost": 535
+                  }
+                },
+                "highest": {
+                  "ids_sha256": "6e9ccf12f31cceb7baa6572f8d2da0895da6f4f9695394bed74407f3ab345b3d",
+                  "normal": {
+                    "rescued": 62,
+                    "leaked": 6,
+                    "mean_cost": 524.18,
+                    "cost": 517
+                  },
+                  "stress": {
+                    "rescued": 53,
+                    "leaked": 11,
+                    "mean_cost": 565.82,
+                    "cost": 556
+                  }
+                },
+                "lowest": {
+                  "ids_sha256": "e16f32f6fff75c9957c1290bd5f1f845d54c597e4adcde79c2836e464dcec095",
+                  "normal": {
+                    "rescued": 88,
+                    "leaked": 3,
+                    "mean_cost": 479.16,
+                    "cost": 473
+                  },
+                  "stress": {
+                    "rescued": 73,
+                    "leaked": 4,
+                    "mean_cost": 507.3,
+                    "cost": 494
+                  }
+                },
+                "value": {
+                  "ids_sha256": "aec39e207e6e921ba4c0894086dd04ef78d0e2ff2e23046cb4cb020c45aa4a47",
+                  "normal": {
+                    "rescued": 85,
+                    "leaked": 0,
+                    "mean_cost": 463.68,
+                    "cost": 458
+                  },
+                  "stress": {
+                    "rescued": 62,
+                    "leaked": 5,
+                    "mean_cost": 531.24,
+                    "cost": 511
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "freeze_sha256": "5af3f7a50a45a1880e6fcecf31942420bcc3aaa4967e686ad0452f4299bc673d"
+    },
+    {
+      "seed": 319,
+      "inputs": {
+        "train": {
+          "devices": 650,
+          "n": 3058,
+          "positives": 449,
+          "cold": 801,
+          "edges": 3665,
+          "first": 100,
+          "matured": 3049,
+          "input_sha256": "ed7c78bc851b03deba3e5875f86423c56d0893552bd6ce31bd18b2bd69b72784"
+        },
+        "select": {
+          "devices": 380,
+          "n": 1709,
+          "positives": 244,
+          "cold": 464,
+          "edges": 2051,
+          "first": 10103,
+          "matured": 13048,
+          "input_sha256": "58cd72e624b236659a6dbc4c690e3ab0d9eb36792a1a51cdfd506c484454503b"
+        },
+        "stable": {
+          "devices": 400,
+          "n": 1834,
+          "positives": 236,
+          "cold": 487,
+          "edges": 2192,
+          "first": 20107,
+          "matured": 23048,
+          "input_sha256": "bce0889e7a35cb9759a3bfb936b30edfd8e40a2852aa387b21ea2c7a008c4693"
+        },
+        "shift": {
+          "devices": 400,
+          "n": 1952,
+          "positives": 111,
+          "cold": 515,
+          "edges": 2301,
+          "first": 30103,
+          "matured": 33049,
+          "input_sha256": "f42b0ef08b0c3cb5a3683813d40619712b8e186fdb8a55f60c489982c107dbca"
+        }
+      },
+      "frozen": {
+        "weights": {
+          "local": [
+            -2.1615988895,
+            0.8902084023,
+            0.6363562843
+          ],
+          "score": [
+            -2.6835174976,
+            0.9003762317,
+            0.6593482272,
+            0.4221295312
+          ]
+        },
+        "choices": {
+          "solo": [
+            2600,
+            1
+          ],
+          "joint": [
+            2600,
+            5
+          ]
+        },
+        "percent": 15,
+        "fixed": 3000,
+        "false_negative_cost": 6,
+        "false_positive_cost": 1
+      },
+      "selection": {
+        "12": {
+          "capacity": 205,
+          "fixed": 162,
+          "choices": {
+            "solo": [
+              3000,
+              0
+            ],
+            "joint": [
+              3200,
+              5
+            ]
+          },
+          "solo": {
+            "n": 226,
+            "cost": 1095,
+            "excess": 21
+          },
+          "joint": {
+            "n": 205,
+            "cost": 1130,
+            "excess": 0
+          }
+        },
+        "15": {
+          "capacity": 256,
+          "fixed": 162,
+          "choices": {
+            "solo": [
+              2600,
+              1
+            ],
+            "joint": [
+              2600,
+              5
+            ]
+          },
+          "solo": {
+            "n": 277,
+            "cost": 1041,
+            "excess": 21
+          },
+          "joint": {
+            "n": 255,
+            "cost": 1061,
+            "excess": 0
+          },
+          "frontier": [
+            {
+              "cut": 800,
+              "degree": 0,
+              "solo_n": 1099,
+              "solo_cost": 1016,
+              "union_n": 1099,
+              "union_cost": 1016
+            },
+            {
+              "cut": 800,
+              "degree": 1,
+              "solo_n": 900,
+              "solo_cost": 1069,
+              "union_n": 939,
+              "union_cost": 1003
+            },
+            {
+              "cut": 800,
+              "degree": 3,
+              "solo_n": 559,
+              "solo_cost": 1155,
+              "union_n": 655,
+              "union_cost": 1013
+            },
+            {
+              "cut": 800,
+              "degree": 5,
+              "solo_n": 398,
+              "solo_cost": 1162,
+              "union_n": 510,
+              "union_cost": 994
+            },
+            {
+              "cut": 800,
+              "degree": 8,
+              "solo_n": 211,
+              "solo_cost": 1346,
+              "union_n": 351,
+              "union_cost": 1101
+            },
+            {
+              "cut": 1000,
+              "degree": 0,
+              "solo_n": 943,
+              "solo_cost": 951,
+              "union_n": 943,
+              "union_cost": 951
+            },
+            {
+              "cut": 1000,
+              "degree": 1,
+              "solo_n": 792,
+              "solo_cost": 1024,
+              "union_n": 831,
+              "union_cost": 958
+            },
+            {
+              "cut": 1000,
+              "degree": 3,
+              "solo_n": 502,
+              "solo_cost": 1133,
+              "union_n": 598,
+              "union_cost": 991
+            },
+            {
+              "cut": 1000,
+              "degree": 5,
+              "solo_n": 362,
+              "solo_cost": 1154,
+              "union_n": 474,
+              "union_cost": 986
+            },
+            {
+              "cut": 1000,
+              "degree": 8,
+              "solo_n": 199,
+              "solo_cost": 1362,
+              "union_n": 339,
+              "union_cost": 1117
+            },
+            {
+              "cut": 1200,
+              "degree": 0,
+              "solo_n": 820,
+              "solo_cost": 891,
+              "union_n": 820,
+              "union_cost": 891
+            },
+            {
+              "cut": 1200,
+              "degree": 1,
+              "solo_n": 694,
+              "solo_cost": 975,
+              "union_n": 733,
+              "union_cost": 909
+            },
+            {
+              "cut": 1200,
+              "degree": 3,
+              "solo_n": 448,
+              "solo_cost": 1121,
+              "union_n": 544,
+              "union_cost": 979
+            },
+            {
+              "cut": 1200,
+              "degree": 5,
+              "solo_n": 329,
+              "solo_cost": 1163,
+              "union_n": 441,
+              "union_cost": 995
+            },
+            {
+              "cut": 1200,
+              "degree": 8,
+              "solo_n": 177,
+              "solo_cost": 1361,
+              "union_n": 317,
+              "union_cost": 1116
+            },
+            {
+              "cut": 1400,
+              "degree": 0,
+              "solo_n": 719,
+              "solo_cost": 902,
+              "union_n": 719,
+              "union_cost": 902
+            },
+            {
+              "cut": 1400,
+              "degree": 1,
+              "solo_n": 620,
+              "solo_cost": 978,
+              "union_n": 659,
+              "union_cost": 912
+            },
+            {
+              "cut": 1400,
+              "degree": 3,
+              "solo_n": 412,
+              "solo_cost": 1120,
+              "union_n": 508,
+              "union_cost": 978
+            },
+            {
+              "cut": 1400,
+              "degree": 5,
+              "solo_n": 303,
+              "solo_cost": 1158,
+              "union_n": 415,
+              "union_cost": 990
+            },
+            {
+              "cut": 1400,
+              "degree": 8,
+              "solo_n": 166,
+              "solo_cost": 1357,
+              "union_n": 306,
+              "union_cost": 1112
+            },
+            {
+              "cut": 1600,
+              "degree": 0,
+              "solo_n": 607,
+              "solo_cost": 874,
+              "union_n": 607,
+              "union_cost": 874
+            },
+            {
+              "cut": 1600,
+              "degree": 1,
+              "solo_n": 527,
+              "solo_cost": 948,
+              "union_n": 566,
+              "union_cost": 882
+            },
+            {
+              "cut": 1600,
+              "degree": 3,
+              "solo_n": 357,
+              "solo_cost": 1100,
+              "union_n": 453,
+              "union_cost": 958
+            },
+            {
+              "cut": 1600,
+              "degree": 5,
+              "solo_n": 270,
+              "solo_cost": 1146,
+              "union_n": 382,
+              "union_cost": 978
+            },
+            {
+              "cut": 1600,
+              "degree": 8,
+              "solo_n": 148,
+              "solo_cost": 1353,
+              "union_n": 288,
+              "union_cost": 1108
+            },
+            {
+              "cut": 1800,
+              "degree": 0,
+              "solo_n": 498,
+              "solo_cost": 926,
+              "union_n": 498,
+              "union_cost": 926
+            },
+            {
+              "cut": 1800,
+              "degree": 1,
+              "solo_n": 439,
+              "solo_cost": 993,
+              "union_n": 478,
+              "union_cost": 927
+            },
+            {
+              "cut": 1800,
+              "degree": 3,
+              "solo_n": 309,
+              "solo_cost": 1136,
+              "union_n": 405,
+              "union_cost": 994
+            },
+            {
+              "cut": 1800,
+              "degree": 5,
+              "solo_n": 238,
+              "solo_cost": 1184,
+              "union_n": 350,
+              "union_cost": 1016
+            },
+            {
+              "cut": 1800,
+              "degree": 8,
+              "solo_n": 133,
+              "solo_cost": 1359,
+              "union_n": 273,
+              "union_cost": 1114
+            },
+            {
+              "cut": 2000,
+              "degree": 0,
+              "solo_n": 410,
+              "solo_cost": 936,
+              "union_n": 410,
+              "union_cost": 936
+            },
+            {
+              "cut": 2000,
+              "degree": 1,
+              "solo_n": 369,
+              "solo_cost": 1000,
+              "union_n": 408,
+              "union_cost": 934
+            },
+            {
+              "cut": 2000,
+              "degree": 3,
+              "solo_n": 265,
+              "solo_cost": 1127,
+              "union_n": 361,
+              "union_cost": 985
+            },
+            {
+              "cut": 2000,
+              "degree": 5,
+              "solo_n": 205,
+              "solo_cost": 1186,
+              "union_n": 317,
+              "union_cost": 1018
+            },
+            {
+              "cut": 2000,
+              "degree": 8,
+              "solo_n": 117,
+              "solo_cost": 1357,
+              "union_n": 257,
+              "union_cost": 1112
+            },
+            {
+              "cut": 2200,
+              "degree": 0,
+              "solo_n": 351,
+              "solo_cost": 954,
+              "union_n": 356,
+              "union_cost": 952
+            },
+            {
+              "cut": 2200,
+              "degree": 1,
+              "solo_n": 317,
+              "solo_cost": 1018,
+              "union_n": 356,
+              "union_cost": 952
+            },
+            {
+              "cut": 2200,
+              "degree": 3,
+              "solo_n": 227,
+              "solo_cost": 1124,
+              "union_n": 323,
+              "union_cost": 982
+            },
+            {
+              "cut": 2200,
+              "degree": 5,
+              "solo_n": 180,
+              "solo_cost": 1189,
+              "union_n": 292,
+              "union_cost": 1021
+            },
+            {
+              "cut": 2200,
+              "degree": 8,
+              "solo_n": 103,
+              "solo_cost": 1364,
+              "union_n": 243,
+              "union_cost": 1119
+            },
+            {
+              "cut": 2400,
+              "degree": 0,
+              "solo_n": 302,
+              "solo_cost": 1010,
+              "union_n": 313,
+              "union_cost": 993
+            },
+            {
+              "cut": 2400,
+              "degree": 1,
+              "solo_n": 274,
+              "solo_cost": 1059,
+              "union_n": 313,
+              "union_cost": 993
+            },
+            {
+              "cut": 2400,
+              "degree": 3,
+              "solo_n": 199,
+              "solo_cost": 1152,
+              "union_n": 295,
+              "union_cost": 1010
+            },
+            {
+              "cut": 2400,
+              "degree": 5,
+              "solo_n": 158,
+              "solo_cost": 1209,
+              "union_n": 270,
+              "union_cost": 1041
+            },
+            {
+              "cut": 2400,
+              "degree": 8,
+              "solo_n": 91,
+              "solo_cost": 1366,
+              "union_n": 231,
+              "union_cost": 1121
+            },
+            {
+              "cut": 2600,
+              "degree": 0,
+              "solo_n": 259,
+              "solo_cost": 1079,
+              "union_n": 277,
+              "union_cost": 1041
+            },
+            {
+              "cut": 2600,
+              "degree": 1,
+              "solo_n": 236,
+              "solo_cost": 1112,
+              "union_n": 277,
+              "union_cost": 1041
+            },
+            {
+              "cut": 2600,
+              "degree": 3,
+              "solo_n": 179,
+              "solo_cost": 1181,
+              "union_n": 275,
+              "union_cost": 1039
+            },
+            {
+              "cut": 2600,
+              "degree": 5,
+              "solo_n": 143,
+              "solo_cost": 1229,
+              "union_n": 255,
+              "union_cost": 1061
+            },
+            {
+              "cut": 2600,
+              "degree": 8,
+              "solo_n": 83,
+              "solo_cost": 1372,
+              "union_n": 223,
+              "union_cost": 1127
+            },
+            {
+              "cut": 2800,
+              "degree": 0,
+              "solo_n": 224,
+              "solo_cost": 1128,
+              "union_n": 250,
+              "union_cost": 1084
+            },
+            {
+              "cut": 2800,
+              "degree": 1,
+              "solo_n": 206,
+              "solo_cost": 1159,
+              "union_n": 250,
+              "union_cost": 1084
+            },
+            {
+              "cut": 2800,
+              "degree": 3,
+              "solo_n": 152,
+              "solo_cost": 1224,
+              "union_n": 248,
+              "union_cost": 1082
+            },
+            {
+              "cut": 2800,
+              "degree": 5,
+              "solo_n": 120,
+              "solo_cost": 1269,
+              "union_n": 232,
+              "union_cost": 1101
+            },
+            {
+              "cut": 2800,
+              "degree": 8,
+              "solo_n": 70,
+              "solo_cost": 1394,
+              "union_n": 210,
+              "union_cost": 1149
+            },
+            {
+              "cut": 3000,
+              "degree": 0,
+              "solo_n": 185,
+              "solo_cost": 1138,
+              "union_n": 226,
+              "union_cost": 1095
+            },
+            {
+              "cut": 3000,
+              "degree": 1,
+              "solo_n": 172,
+              "solo_cost": 1167,
+              "union_n": 226,
+              "union_cost": 1095
+            },
+            {
+              "cut": 3000,
+              "degree": 3,
+              "solo_n": 130,
+              "solo_cost": 1237,
+              "union_n": 226,
+              "union_cost": 1095
+            },
+            {
+              "cut": 3000,
+              "degree": 5,
+              "solo_n": 104,
+              "solo_cost": 1281,
+              "union_n": 216,
+              "union_cost": 1113
+            },
+            {
+              "cut": 3000,
+              "degree": 8,
+              "solo_n": 58,
+              "solo_cost": 1389,
+              "union_n": 198,
+              "union_cost": 1144
+            },
+            {
+              "cut": 3200,
+              "degree": 0,
+              "solo_n": 161,
+              "solo_cost": 1170,
+              "union_n": 209,
+              "union_cost": 1120
+            },
+            {
+              "cut": 3200,
+              "degree": 1,
+              "solo_n": 149,
+              "solo_cost": 1193,
+              "union_n": 209,
+              "union_cost": 1120
+            },
+            {
+              "cut": 3200,
+              "degree": 3,
+              "solo_n": 112,
+              "solo_cost": 1261,
+              "union_n": 209,
+              "union_cost": 1120
+            },
+            {
+              "cut": 3200,
+              "degree": 5,
+              "solo_n": 93,
+              "solo_cost": 1298,
+              "union_n": 205,
+              "union_cost": 1130
+            },
+            {
+              "cut": 3200,
+              "degree": 8,
+              "solo_n": 52,
+              "solo_cost": 1397,
+              "union_n": 192,
+              "union_cost": 1152
+            },
+            {
+              "cut": 3400,
+              "degree": 0,
+              "solo_n": 137,
+              "solo_cost": 1202,
+              "union_n": 193,
+              "union_cost": 1146
+            },
+            {
+              "cut": 3400,
+              "degree": 1,
+              "solo_n": 127,
+              "solo_cost": 1227,
+              "union_n": 193,
+              "union_cost": 1146
+            },
+            {
+              "cut": 3400,
+              "degree": 3,
+              "solo_n": 95,
+              "solo_cost": 1286,
+              "union_n": 193,
+              "union_cost": 1146
+            },
+            {
+              "cut": 3400,
+              "degree": 5,
+              "solo_n": 81,
+              "solo_cost": 1314,
+              "union_n": 193,
+              "union_cost": 1146
+            },
+            {
+              "cut": 3400,
+              "degree": 8,
+              "solo_n": 46,
+              "solo_cost": 1398,
+              "union_n": 186,
+              "union_cost": 1153
+            },
+            {
+              "cut": 3600,
+              "degree": 0,
+              "solo_n": 119,
+              "solo_cost": 1219,
+              "union_n": 182,
+              "union_cost": 1149
+            },
+            {
+              "cut": 3600,
+              "degree": 1,
+              "solo_n": 110,
+              "solo_cost": 1245,
+              "union_n": 182,
+              "union_cost": 1149
+            },
+            {
+              "cut": 3600,
+              "degree": 3,
+              "solo_n": 82,
+              "solo_cost": 1294,
+              "union_n": 182,
+              "union_cost": 1149
+            },
+            {
+              "cut": 3600,
+              "degree": 5,
+              "solo_n": 70,
+              "solo_cost": 1317,
+              "union_n": 182,
+              "union_cost": 1149
+            },
+            {
+              "cut": 3600,
+              "degree": 8,
+              "solo_n": 39,
+              "solo_cost": 1398,
+              "union_n": 179,
+              "union_cost": 1153
+            },
+            {
+              "cut": 3800,
+              "degree": 0,
+              "solo_n": 100,
+              "solo_cost": 1242,
+              "union_n": 172,
+              "union_cost": 1153
+            },
+            {
+              "cut": 3800,
+              "degree": 1,
+              "solo_n": 92,
+              "solo_cost": 1262,
+              "union_n": 172,
+              "union_cost": 1153
+            },
+            {
+              "cut": 3800,
+              "degree": 3,
+              "solo_n": 68,
+              "solo_cost": 1301,
+              "union_n": 172,
+              "union_cost": 1153
+            },
+            {
+              "cut": 3800,
+              "degree": 5,
+              "solo_n": 57,
+              "solo_cost": 1318,
+              "union_n": 172,
+              "union_cost": 1153
+            },
+            {
+              "cut": 3800,
+              "degree": 8,
+              "solo_n": 31,
+              "solo_cost": 1404,
+              "union_n": 171,
+              "union_cost": 1159
+            },
+            {
+              "cut": 4000,
+              "degree": 0,
+              "solo_n": 86,
+              "solo_cost": 1256,
+              "union_n": 169,
+              "union_cost": 1164
+            },
+            {
+              "cut": 4000,
+              "degree": 1,
+              "solo_n": 79,
+              "solo_cost": 1277,
+              "union_n": 169,
+              "union_cost": 1164
+            },
+            {
+              "cut": 4000,
+              "degree": 3,
+              "solo_n": 60,
+              "solo_cost": 1314,
+              "union_n": 169,
+              "union_cost": 1164
+            },
+            {
+              "cut": 4000,
+              "degree": 5,
+              "solo_n": 53,
+              "solo_cost": 1328,
+              "union_n": 169,
+              "union_cost": 1164
+            },
+            {
+              "cut": 4000,
+              "degree": 8,
+              "solo_n": 29,
+              "solo_cost": 1409,
+              "union_n": 169,
+              "union_cost": 1164
+            },
+            {
+              "cut": 4200,
+              "degree": 0,
+              "solo_n": 71,
+              "solo_cost": 1283,
+              "union_n": 167,
+              "union_cost": 1162
+            },
+            {
+              "cut": 4200,
+              "degree": 1,
+              "solo_n": 65,
+              "solo_cost": 1305,
+              "union_n": 167,
+              "union_cost": 1162
+            },
+            {
+              "cut": 4200,
+              "degree": 3,
+              "solo_n": 50,
+              "solo_cost": 1332,
+              "union_n": 167,
+              "union_cost": 1162
+            },
+            {
+              "cut": 4200,
+              "degree": 5,
+              "solo_n": 44,
+              "solo_cost": 1347,
+              "union_n": 167,
+              "union_cost": 1162
+            },
+            {
+              "cut": 4200,
+              "degree": 8,
+              "solo_n": 25,
+              "solo_cost": 1412,
+              "union_n": 167,
+              "union_cost": 1162
+            },
+            {
+              "cut": 10000,
+              "degree": 0,
+              "solo_n": 0,
+              "solo_cost": 1464,
+              "union_n": 162,
+              "union_cost": 1157
+            },
+            {
+              "cut": 10000,
+              "degree": 1,
+              "solo_n": 0,
+              "solo_cost": 1464,
+              "union_n": 162,
+              "union_cost": 1157
+            },
+            {
+              "cut": 10000,
+              "degree": 3,
+              "solo_n": 0,
+              "solo_cost": 1464,
+              "union_n": 162,
+              "union_cost": 1157
+            },
+            {
+              "cut": 10000,
+              "degree": 5,
+              "solo_n": 0,
+              "solo_cost": 1464,
+              "union_n": 162,
+              "union_cost": 1157
+            },
+            {
+              "cut": 10000,
+              "degree": 8,
+              "solo_n": 0,
+              "solo_cost": 1464,
+              "union_n": 162,
+              "union_cost": 1157
+            }
+          ]
+        },
+        "18": {
+          "capacity": 307,
+          "fixed": 162,
+          "choices": {
+            "solo": [
+              2400,
+              0
+            ],
+            "joint": [
+              2400,
+              3
+            ]
+          },
+          "solo": {
+            "n": 313,
+            "cost": 993,
+            "excess": 6
+          },
+          "joint": {
+            "n": 295,
+            "cost": 1010,
+            "excess": 0
+          }
+        },
+        "24": {
+          "capacity": 410,
+          "fixed": 162,
+          "choices": {
+            "solo": [
+              2000,
+              0
+            ],
+            "joint": [
+              2000,
+              1
+            ]
+          },
+          "solo": {
+            "n": 410,
+            "cost": 936,
+            "excess": 0
+          },
+          "joint": {
+            "n": 408,
+            "cost": 934,
+            "excess": 0
+          }
+        }
+      },
+      "windows": {
+        "stable": {
+          "capacity": 275,
+          "diagnostics": {
+            "local": {
+              "ap": 0.415951,
+              "auc": 0.789428,
+              "brier": 0.094322
+            },
+            "score": {
+              "ap": 0.449938,
+              "auc": 0.804924,
+              "brier": 0.091777
+            },
+            "delta_ap": 0.033987,
+            "paired_range": [
+              0.011226,
+              0.060441
+            ],
+            "valid_draws": 200
+          },
+          "solo": {
+            "sets": {
+              "fixed": {
+                "n": 196,
+                "positives": 90,
+                "negatives": 106,
+                "ids_sha256": "af93f0992ab07d840b763175e3439f1d3cf68f1e03f2fde3e1eadc9748381bce"
+              },
+              "adjustable": {
+                "n": 250,
+                "positives": 111,
+                "negatives": 139,
+                "ids_sha256": "1639db5176ae191e139f0ec21207b24a8d9f05c2c29db5f7bd2a6f642818216e"
+              },
+              "overlap": {
+                "n": 141,
+                "positives": 72,
+                "negatives": 69,
+                "ids_sha256": "3ddba851cd57559d6153188a39414f8a1694957cf49eb2cdc8b6a24e366979a0"
+              },
+              "union": {
+                "n": 305,
+                "positives": 129,
+                "negatives": 176,
+                "ids_sha256": "c609ab42c9ff276eec67392bb15012291881ef0766e9307f9f8e77a241cbf6b1"
+              }
+            },
+            "cost": 818,
+            "missed": 107,
+            "fixed_cost": 982,
+            "excess": 30,
+            "guard": {
+              "n": 275,
+              "ids_sha256": "55f91bb9dee2675eb6aabca059f2d28c80de0a5b9eb20e941c3edd1eaa1d0534",
+              "additional_misses": 8,
+              "cleared_negatives": 22,
+              "cost": 844
+            }
+          },
+          "joint": {
+            "sets": {
+              "fixed": {
+                "n": 196,
+                "positives": 90,
+                "negatives": 106,
+                "ids_sha256": "af93f0992ab07d840b763175e3439f1d3cf68f1e03f2fde3e1eadc9748381bce"
+              },
+              "adjustable": {
+                "n": 138,
+                "positives": 63,
+                "negatives": 75,
+                "ids_sha256": "0243e3628d0ae3463fa4b0b875e4017efe90e697cef83b1c51c6cea0055dba05"
+              },
+              "overlap": {
+                "n": 55,
+                "positives": 32,
+                "negatives": 23,
+                "ids_sha256": "8950b5545296c814f86bec5dbc59fcda8c253d89d20877ed4d2cd6240fa20744"
+              },
+              "union": {
+                "n": 279,
+                "positives": 121,
+                "negatives": 158,
+                "ids_sha256": "8db55a5f861c7493941b973a3d21ace1b2fceab5feece24d217d0346565fb5c2"
+              }
+            },
+            "cost": 848,
+            "missed": 115,
+            "fixed_cost": 982,
+            "excess": 4,
+            "guard": {
+              "n": 275,
+              "ids_sha256": "f3647a07230f866b3bdac2379493b3cf61bab1f8f5ad14d14aed18b8dcd28133",
+              "additional_misses": 2,
+              "cleared_negatives": 2,
+              "cost": 858
+            }
+          },
+          "budgets": {
+            "10": {
+              "slots": 27,
+              "results": {
+                "lottery": {
+                  "ids_sha256": "bb78fa32a7b59e72eb1eb273fdf11ea6dfb94b9d8bd10fc9ada3c78c65d0938d",
+                  "normal": {
+                    "rescued": 13,
+                    "leaked": 1,
+                    "mean_cost": 849.62,
+                    "cost": 851
+                  },
+                  "stress": {
+                    "rescued": 12,
+                    "leaked": 3,
+                    "mean_cost": 858.26,
+                    "cost": 864
+                  }
+                },
+                "highest": {
+                  "ids_sha256": "0d0185052fcf5624c46ba0f1afd5770106c22281c89d55e7ec6fa033eb842308",
+                  "normal": {
+                    "rescued": 5,
+                    "leaked": 3,
+                    "mean_cost": 878.3,
+                    "cost": 871
+                  },
+                  "stress": {
+                    "rescued": 5,
+                    "leaked": 9,
+                    "mean_cost": 898.16,
+                    "cost": 907
+                  }
+                },
+                "lowest": {
+                  "ids_sha256": "33bda74796420d0ef392df1546a24c68c06b8cd3324e6f41c8a286d7ebab943d",
+                  "normal": {
+                    "rescued": 16,
+                    "leaked": 2,
+                    "mean_cost": 851.22,
+                    "cost": 854
+                  },
+                  "stress": {
+                    "rescued": 15,
+                    "leaked": 3,
+                    "mean_cost": 855.6,
+                    "cost": 861
+                  }
+                },
+                "value": {
+                  "ids_sha256": "60a48246bd437e5bc654122a74ce87be9f5e0435c0480de1ac408e6b721aa698",
+                  "normal": {
+                    "rescued": 17,
+                    "leaked": 0,
+                    "mean_cost": 842.44,
+                    "cost": 841
+                  },
+                  "stress": {
+                    "rescued": 13,
+                    "leaked": 2,
+                    "mean_cost": 860.92,
+                    "cost": 857
+                  }
+                }
+              }
+            },
+            "25": {
+              "slots": 68,
+              "results": {
+                "lottery": {
+                  "ids_sha256": "03b2ceaa22b6fd08209c9db34373e985995b083077a47083120b5fcecfa928e7",
+                  "normal": {
+                    "rescued": 27,
+                    "leaked": 5,
+                    "mean_cost": 853.88,
+                    "cost": 861
+                  },
+                  "stress": {
+                    "rescued": 23,
+                    "leaked": 14,
+                    "mean_cost": 883.58,
+                    "cost": 919
+                  }
+                },
+                "highest": {
+                  "ids_sha256": "2aaac709f6674623f6ce5b22106791084cc6b2a1f37b12cc3a6207341ce32fa4",
+                  "normal": {
+                    "rescued": 22,
+                    "leaked": 7,
+                    "mean_cost": 876.28,
+                    "cost": 878
+                  },
+                  "stress": {
+                    "rescued": 21,
+                    "leaked": 17,
+                    "mean_cost": 918.16,
+                    "cost": 939
+                  }
+                },
+                "lowest": {
+                  "ids_sha256": "0e47c88c18a0f5dde601f1da8fefaaa978ad08717c66c600016cb6ba54113545",
+                  "normal": {
+                    "rescued": 37,
+                    "leaked": 3,
+                    "mean_cost": 843.98,
+                    "cost": 839
+                  },
+                  "stress": {
+                    "rescued": 32,
+                    "leaked": 6,
+                    "mean_cost": 867.62,
+                    "cost": 862
+                  }
+                },
+                "value": {
+                  "ids_sha256": "ffba190028f1096cb5866c0a7ea29e69cb4f6e0531d61cea75367c6a3c99ef32",
+                  "normal": {
+                    "rescued": 38,
+                    "leaked": 0,
+                    "mean_cost": 825.6,
+                    "cost": 820
+                  },
+                  "stress": {
+                    "rescued": 29,
+                    "leaked": 8,
+                    "mean_cost": 880.92,
+                    "cost": 877
+                  }
+                }
+              }
+            },
+            "50": {
+              "slots": 137,
+              "results": {
+                "lottery": {
+                  "ids_sha256": "e2e4beba1cd3e21a93b5669bd2bff9247e106fef7d7ced8f0650e50674f87608",
+                  "normal": {
+                    "rescued": 58,
+                    "leaked": 8,
+                    "mean_cost": 853.64,
+                    "cost": 848
+                  },
+                  "stress": {
+                    "rescued": 50,
+                    "leaked": 23,
+                    "mean_cost": 916.46,
+                    "cost": 946
+                  }
+                },
+                "highest": {
+                  "ids_sha256": "e755178b6237957f8c914adb65e43f28f0faba987741c84948425dd80bd14c93",
+                  "normal": {
+                    "rescued": 52,
+                    "leaked": 14,
+                    "mean_cost": 881.36,
+                    "cost": 890
+                  },
+                  "stress": {
+                    "rescued": 46,
+                    "leaked": 30,
+                    "mean_cost": 956.36,
+                    "cost": 992
+                  }
+                },
+                "lowest": {
+                  "ids_sha256": "6f3949cfeceb55eb803af1c21fa1e88cc97d720d0b051ce7cddb3a3b84ee2b81",
+                  "normal": {
+                    "rescued": 72,
+                    "leaked": 7,
+                    "mean_cost": 827.68,
+                    "cost": 828
+                  },
+                  "stress": {
+                    "rescued": 61,
+                    "leaked": 16,
+                    "mean_cost": 887.2,
+                    "cost": 893
+                  }
+                },
+                "value": {
+                  "ids_sha256": "aed74fcca5bd63057d4559a40e75033414c1ad512bf06c1935075dc7deaee518",
+                  "normal": {
+                    "rescued": 75,
+                    "leaked": 1,
+                    "mean_cost": 796.92,
+                    "cost": 789
+                  },
+                  "stress": {
+                    "rescued": 58,
+                    "leaked": 20,
+                    "mean_cost": 913.8,
+                    "cost": 920
+                  }
+                }
+              }
+            }
+          }
+        },
+        "shift": {
+          "capacity": 292,
+          "diagnostics": {
+            "local": {
+              "ap": 0.218847,
+              "auc": 0.738991,
+              "brier": 0.062864
+            },
+            "score": {
+              "ap": 0.172293,
+              "auc": 0.730146,
+              "brier": 0.065771
+            },
+            "delta_ap": -0.046554,
+            "paired_range": [
+              -0.0731,
+              -0.013346
+            ],
+            "valid_draws": 200
+          },
+          "solo": {
+            "sets": {
+              "fixed": {
+                "n": 204,
+                "positives": 40,
+                "negatives": 164,
+                "ids_sha256": "db9155c913a6cb0d661d60ec0de4f41ea5abad946300a40c8e202aa5a9bac8aa"
+              },
+              "adjustable": {
+                "n": 302,
+                "positives": 40,
+                "negatives": 262,
+                "ids_sha256": "022366f33af761539564603ebc3ab7eef2ebfddaf25f1dfa6f40f75bf2c9c879"
+              },
+              "overlap": {
+                "n": 154,
+                "positives": 27,
+                "negatives": 127,
+                "ids_sha256": "bad549e75c59b9e7cd323446e697ae1ee91e99f9a0428a92f02ebf9e24b38a66"
+              },
+              "union": {
+                "n": 352,
+                "positives": 53,
+                "negatives": 299,
+                "ids_sha256": "4189def2b1503ca1c5b0931098c56f256e83478b26eb1f7f9fa7b5d5f979a9f9"
+              }
+            },
+            "cost": 647,
+            "missed": 58,
+            "fixed_cost": 590,
+            "excess": 60,
+            "guard": {
+              "n": 292,
+              "ids_sha256": "3ed050ade7a648daf0b53e3ab82b73e4449a00a964a4bab1dd0988713f8fa2c6",
+              "additional_misses": 3,
+              "cleared_negatives": 57,
+              "cost": 608
+            }
+          },
+          "joint": {
+            "sets": {
+              "fixed": {
+                "n": 204,
+                "positives": 40,
+                "negatives": 164,
+                "ids_sha256": "db9155c913a6cb0d661d60ec0de4f41ea5abad946300a40c8e202aa5a9bac8aa"
+              },
+              "adjustable": {
+                "n": 183,
+                "positives": 22,
+                "negatives": 161,
+                "ids_sha256": "d8fecc75ce6bc579208100383beb43eb20fefbeb730c979a273da62db531a59d"
+              },
+              "overlap": {
+                "n": 68,
+                "positives": 11,
+                "negatives": 57,
+                "ids_sha256": "2a43ec634747c5b3e6ade2ea57227159cea4d02165d6c45f812317aa090736ea"
+              },
+              "union": {
+                "n": 319,
+                "positives": 51,
+                "negatives": 268,
+                "ids_sha256": "c58e78d435a6ba9a0e9291bd92ac16276cb28f609c2ae32c272ffa6bb62470d8"
+              }
+            },
+            "cost": 628,
+            "missed": 60,
+            "fixed_cost": 590,
+            "excess": 27,
+            "guard": {
+              "n": 292,
+              "ids_sha256": "7c8492f5e6d57384efb5f257aebeaafbb4b2b2d3e8076d4ec26ac7bad7ec658f",
+              "additional_misses": 2,
+              "cleared_negatives": 25,
+              "cost": 615
+            }
+          },
+          "budgets": {
+            "10": {
+              "slots": 29,
+              "results": {
+                "lottery": {
+                  "ids_sha256": "6db9c9245e803f2fc6ee384cb1d0d16306f85d8f7d0263b11ba425cbbed612a2",
+                  "normal": {
+                    "rescued": 18,
+                    "leaked": 2,
+                    "mean_cost": 607.78,
+                    "cost": 609
+                  },
+                  "stress": {
+                    "rescued": 17,
+                    "leaked": 2,
+                    "mean_cost": 613.9,
+                    "cost": 610
+                  }
+                },
+                "highest": {
+                  "ids_sha256": "c37f75dcf847c9685003d59462ce2e40f5023c456173d063550519e3973e7e3a",
+                  "normal": {
+                    "rescued": 15,
+                    "leaked": 0,
+                    "mean_cost": 608.36,
+                    "cost": 600
+                  },
+                  "stress": {
+                    "rescued": 14,
+                    "leaked": 3,
+                    "mean_cost": 619.22,
+                    "cost": 619
+                  }
+                },
+                "lowest": {
+                  "ids_sha256": "77fa55231e642c49e21ff54d453e6b1d34acdbedc4e576b7806deb03dbae80a4",
+                  "normal": {
+                    "rescued": 18,
+                    "leaked": 0,
+                    "mean_cost": 599.46,
+                    "cost": 597
+                  },
+                  "stress": {
+                    "rescued": 13,
+                    "leaked": 0,
+                    "mean_cost": 608.58,
+                    "cost": 602
+                  }
+                },
+                "value": {
+                  "ids_sha256": "498b7446b9cb136e78b2f18d57da784e1bd4e8692211f074d1942d049513b08c",
+                  "normal": {
+                    "rescued": 21,
+                    "leaked": 0,
+                    "mean_cost": 595.28,
+                    "cost": 594
+                  },
+                  "stress": {
+                    "rescued": 16,
+                    "leaked": 0,
+                    "mean_cost": 611.24,
+                    "cost": 599
+                  }
+                }
+              }
+            },
+            "25": {
+              "slots": 73,
+              "results": {
+                "lottery": {
+                  "ids_sha256": "297e58d18e2310a78bbba2ea6bfe25382a8f77d916479e5f95fc37a74dcf9641",
+                  "normal": {
+                    "rescued": 52,
+                    "leaked": 3,
+                    "mean_cost": 585.48,
+                    "cost": 581
+                  },
+                  "stress": {
+                    "rescued": 48,
+                    "leaked": 3,
+                    "mean_cost": 599.94,
+                    "cost": 585
+                  }
+                },
+                "highest": {
+                  "ids_sha256": "a7440a5f0f5689a519a69e3068ca14b0803a67cd78022a2def91ab2482ccf578",
+                  "normal": {
+                    "rescued": 44,
+                    "leaked": 1,
+                    "mean_cost": 589.12,
+                    "cost": 577
+                  },
+                  "stress": {
+                    "rescued": 37,
+                    "leaked": 6,
+                    "mean_cost": 613.24,
+                    "cost": 614
+                  }
+                },
+                "lowest": {
+                  "ids_sha256": "e2b17aba123e7dd0dede01756867f14357207cfa013f93e4449d04483231b8f0",
+                  "normal": {
+                    "rescued": 50,
+                    "leaked": 0,
+                    "mean_cost": 574.66,
+                    "cost": 565
+                  },
+                  "stress": {
+                    "rescued": 45,
+                    "leaked": 2,
+                    "mean_cost": 597.28,
+                    "cost": 582
+                  }
+                },
+                "value": {
+                  "ids_sha256": "3dda90cc77605fe6f61059758faf3171a9ad8dfc95d0c0aa6d4eb5f5385fadd3",
+                  "normal": {
+                    "rescued": 57,
+                    "leaked": 0,
+                    "mean_cost": 561.76,
+                    "cost": 558
+                  },
+                  "stress": {
+                    "rescued": 41,
+                    "leaked": 2,
+                    "mean_cost": 597.28,
+                    "cost": 586
+                  }
+                }
+              }
+            },
+            "50": {
+              "slots": 146,
+              "results": {
+                "lottery": {
+                  "ids_sha256": "ca36c11488243905913c871b51ffdb637c118eefa673e065df1a12204709a65e",
+                  "normal": {
+                    "rescued": 99,
+                    "leaked": 4,
+                    "mean_cost": 553.84,
+                    "cost": 540
+                  },
+                  "stress": {
+                    "rescued": 88,
+                    "leaked": 8,
+                    "mean_cost": 590.2,
+                    "cost": 575
+                  }
+                },
+                "highest": {
+                  "ids_sha256": "77fa5a883dfa22bf36468e1af584ad99fcbf6a2a19503dee0b3174fbcd2957ee",
+                  "normal": {
+                    "rescued": 90,
+                    "leaked": 3,
+                    "mean_cost": 551.1,
+                    "cost": 543
+                  },
+                  "stress": {
+                    "rescued": 76,
+                    "leaked": 11,
+                    "mean_cost": 592.86,
+                    "cost": 605
+                  }
+                },
+                "lowest": {
+                  "ids_sha256": "fc85400291f562140597d7ad08432e97414228f460b27063daf0203a02cb0dae",
+                  "normal": {
+                    "rescued": 102,
+                    "leaked": 2,
+                    "mean_cost": 528.96,
+                    "cost": 525
+                  },
+                  "stress": {
+                    "rescued": 85,
+                    "leaked": 5,
+                    "mean_cost": 568.92,
+                    "cost": 560
+                  }
+                },
+                "value": {
+                  "ids_sha256": "90cd75b6fca5e7763cfa70b42b4a620601880ca083073257832ae537ff9bf9d9",
+                  "normal": {
+                    "rescued": 108,
+                    "leaked": 0,
+                    "mean_cost": 513.16,
+                    "cost": 507
+                  },
+                  "stress": {
+                    "rescued": 78,
+                    "leaked": 10,
+                    "mean_cost": 590.2,
+                    "cost": 597
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "freeze_sha256": "49b8f858b02ddb01ad81bb9ea2928fb80ab10174a6b9a50841b9e9c5caa3cfea"
+    }
+  ],
+  "replication": {
+    "stable": {
+      "records": [
+        {
+          "seed": 8000,
+          "input_sha256": "8b4378668db2d2d9fd08f12e5a897cc67c346ff47275c67d7eb883f347386b61",
+          "n": 1831,
+          "delta_ap": 0.022303,
+          "excess": 59,
+          "fixed_cost": 1145,
+          "raw_cost": 1073,
+          "blocked": "fixed_alone_exceeds_capacity"
+        },
+        {
+          "seed": 8001,
+          "input_sha256": "cf9215f1079737991ced4381f64826f0880c2dc4dc7095ca54c2f77b0b927ffc",
+          "n": 1825,
+          "delta_ap": 0.002427,
+          "excess": 2,
+          "fixed_cost": 1111,
+          "raw_cost": 1070,
+          "guard_cost": 1068,
+          "admitted": 273,
+          "slots": 68,
+          "normal": {
+            "value": 1030.96,
+            "lowest": 1046.2,
+            "highest": 1060.46,
+            "lottery": 1054.42
+          },
+          "stress": {
+            "value": 1080.28,
+            "lowest": 1072.3,
+            "highest": 1093.58,
+            "lottery": 1080.28
+          }
+        },
+        {
+          "seed": 8002,
+          "input_sha256": "f97da3936629635cc93199dffe2df8426f597e23010cff45321c5155fb87bc56",
+          "n": 1864,
+          "delta_ap": 0.039202,
+          "excess": 34,
+          "fixed_cost": 1168,
+          "raw_cost": 1074,
+          "guard_cost": 1103,
+          "admitted": 279,
+          "slots": 69,
+          "normal": {
+            "value": 1054.6,
+            "lowest": 1065.96,
+            "highest": 1119.68,
+            "lottery": 1090.48
+          },
+          "stress": {
+            "value": 1090.66,
+            "lowest": 1077.36,
+            "highest": 1159.82,
+            "lottery": 1114.6
+          }
+        },
+        {
+          "seed": 8003,
+          "input_sha256": "cfcd8f108d86ed43f0c1e4266dc673a8c51c6ca45a70aa359dae1bf0862a8eca",
+          "n": 1843,
+          "delta_ap": 0.0133,
+          "excess": 33,
+          "fixed_cost": 1048,
+          "raw_cost": 1013,
+          "guard_cost": 1043,
+          "admitted": 276,
+          "slots": 69,
+          "normal": {
+            "value": 998.08,
+            "lowest": 1006.22,
+            "highest": 1049.92,
+            "lottery": 1023.86
+          },
+          "stress": {
+            "value": 1038.64,
+            "lowest": 1028.0,
+            "highest": 1086.52,
+            "lottery": 1051.94
+          }
+        },
+        {
+          "seed": 8004,
+          "input_sha256": "29a074da9566b0267b2ce9bcaf5ac796dfc50e16929a83f17d0013905dfc4d21",
+          "n": 1994,
+          "delta_ap": 0.025013,
+          "excess": 70,
+          "fixed_cost": 1579,
+          "raw_cost": 1446,
+          "guard_cost": 1579,
+          "admitted": 299,
+          "slots": 74,
+          "normal": {
+            "value": 1535.28,
+            "lowest": 1553.4,
+            "highest": 1607.14,
+            "lottery": 1568.64
+          },
+          "stress": {
+            "value": 1584.54,
+            "lowest": 1576.56,
+            "highest": 1645.72,
+            "lottery": 1592.52
+          }
+        },
+        {
+          "seed": 8005,
+          "input_sha256": "c8349da24d951d8e87091bbeb13fd1c5eed0d594d21267f2afcc7bb81b9d4625",
+          "n": 1723,
+          "delta_ap": 0.010625,
+          "excess": 5,
+          "fixed_cost": 999,
+          "raw_cost": 954,
+          "guard_cost": 949,
+          "admitted": 258,
+          "slots": 64,
+          "normal": {
+            "value": 913.32,
+            "lowest": 932.86,
+            "highest": 960.04,
+            "lottery": 946.3
+          },
+          "stress": {
+            "value": 958.68,
+            "lowest": 964.0,
+            "highest": 995.92,
+            "lottery": 971.98
+          }
+        },
+        {
+          "seed": 8006,
+          "input_sha256": "cf6f688d42d7a080289c674fc812b3fc52ead3ea6405a89479f0313d2343b5f0",
+          "n": 1785,
+          "delta_ap": 0.029548,
+          "excess": 43,
+          "fixed_cost": 1125,
+          "raw_cost": 1019,
+          "guard_cost": 1109,
+          "admitted": 267,
+          "slots": 66,
+          "normal": {
+            "value": 1065.68,
+            "lowest": 1081.64,
+            "highest": 1117.9,
+            "lottery": 1088.66
+          },
+          "stress": {
+            "value": 1104.02,
+            "lowest": 1104.02,
+            "highest": 1154.56,
+            "lottery": 1119.98
+          }
+        },
+        {
+          "seed": 8007,
+          "input_sha256": "aa22e11949804b9ffb93449284a6b6bc57562f1c9f4f252c2e2865f08d494764",
+          "n": 1921,
+          "delta_ap": 0.036085,
+          "excess": 49,
+          "fixed_cost": 1207,
+          "raw_cost": 1115,
+          "guard_cost": 1157,
+          "admitted": 288,
+          "slots": 72,
+          "normal": {
+            "value": 1112.8,
+            "lowest": 1125.76,
+            "highest": 1171.46,
+            "lottery": 1128.96
+          },
+          "stress": {
+            "value": 1158.58,
+            "lowest": 1150.6,
+            "highest": 1219.76,
+            "lottery": 1153.26
+          }
+        },
+        {
+          "seed": 8008,
+          "input_sha256": "133dd638c63f9f6508a25699842500b28b99516dd17d1f0dddd914bbd65e2433",
+          "n": 1885,
+          "delta_ap": 0.009278,
+          "excess": 42,
+          "fixed_cost": 1203,
+          "raw_cost": 1142,
+          "guard_cost": 1184,
+          "admitted": 282,
+          "slots": 70,
+          "normal": {
+            "value": 1143.96,
+            "lowest": 1177.56,
+            "highest": 1189.52,
+            "lottery": 1188.26
+          },
+          "stress": {
+            "value": 1192.26,
+            "lowest": 1200.24,
+            "highest": 1226.84,
+            "lottery": 1218.86
+          }
+        },
+        {
+          "seed": 8009,
+          "input_sha256": "12cc0cc16d3d4296368d451c29582373e23d36f7ad48c2aeb9454af25e32e0d7",
+          "n": 1880,
+          "delta_ap": 0.024442,
+          "excess": 37,
+          "fixed_cost": 1298,
+          "raw_cost": 1203,
+          "guard_cost": 1271,
+          "admitted": 282,
+          "slots": 70,
+          "normal": {
+            "value": 1233.28,
+            "lowest": 1247.54,
+            "highest": 1291.12,
+            "lottery": 1269.5
+          },
+          "stress": {
+            "value": 1284.58,
+            "lowest": 1265.96,
+            "highest": 1340.44,
+            "lottery": 1297.88
+          }
+        },
+        {
+          "seed": 8010,
+          "input_sha256": "4a0f3cd518f4128d96dbd96a01ed351770439ee1cba8a9f6c32f04b30e21bdc6",
+          "n": 1731,
+          "delta_ap": 0.00826,
+          "excess": 14,
+          "fixed_cost": 1003,
+          "raw_cost": 972,
+          "guard_cost": 993,
+          "admitted": 259,
+          "slots": 64,
+          "normal": {
+            "value": 951.52,
+            "lowest": 961.24,
+            "highest": 999.06,
+            "lottery": 967.48
+          },
+          "stress": {
+            "value": 989.38,
+            "lowest": 981.4,
+            "highest": 1039.92,
+            "lottery": 997.36
+          }
+        },
+        {
+          "seed": 8011,
+          "input_sha256": "7e9585dcd4468fcec1e878e4db5de1e4147fbc52affc726f06f84261c0fe26a8",
+          "n": 1803,
+          "delta_ap": 0.038197,
+          "excess": 20,
+          "fixed_cost": 1045,
+          "raw_cost": 954,
+          "guard_cost": 990,
+          "admitted": 270,
+          "slots": 67,
+          "normal": {
+            "value": 942.28,
+            "lowest": 960.9,
+            "highest": 1002.28,
+            "lottery": 983.34
+          },
+          "stress": {
+            "value": 976.36,
+            "lowest": 979.02,
+            "highest": 1040.2,
+            "lottery": 1018.92
+          }
+        },
+        {
+          "seed": 8012,
+          "input_sha256": "3fc32878fd791bf8bae1133f7ccd26e6b4ebb12dce2fda1e88e92b6ce2ea74b5",
+          "n": 1796,
+          "delta_ap": 0.026154,
+          "excess": 36,
+          "fixed_cost": 1043,
+          "raw_cost": 998,
+          "guard_cost": 1046,
+          "admitted": 269,
+          "slots": 67,
+          "normal": {
+            "value": 1005.24,
+            "lowest": 1017.56,
+            "highest": 1060.94,
+            "lottery": 1039.9
+          },
+          "stress": {
+            "value": 1048.32,
+            "lowest": 1035.02,
+            "highest": 1106.84,
+            "lottery": 1069.6
+          }
+        },
+        {
+          "seed": 8013,
+          "input_sha256": "1388e1a74f84604ddf9326286b2f4c090429ce445086e75758cb2539b8703215",
+          "n": 1740,
+          "delta_ap": 0.005381,
+          "excess": 39,
+          "fixed_cost": 947,
+          "raw_cost": 919,
+          "guard_cost": 929,
+          "admitted": 261,
+          "slots": 65,
+          "normal": {
+            "value": 890.08,
+            "lowest": 911.94,
+            "highest": 934.52,
+            "lottery": 916.58
+          },
+          "stress": {
+            "value": 932.68,
+            "lowest": 935.34,
+            "highest": 969.92,
+            "lottery": 938.0
+          }
+        },
+        {
+          "seed": 8014,
+          "input_sha256": "0f588c54d57aedfd375ef32aba8819befe3a9ca7e84bd908d107280f346045f8",
+          "n": 1822,
+          "delta_ap": 0.011403,
+          "excess": 25,
+          "fixed_cost": 1267,
+          "raw_cost": 1224,
+          "guard_cost": 1262,
+          "admitted": 273,
+          "slots": 68,
+          "normal": {
+            "value": 1216.84,
+            "lowest": 1235.66,
+            "highest": 1267.38,
+            "lottery": 1246.64
+          },
+          "stress": {
+            "value": 1255.66,
+            "lowest": 1260.98,
+            "highest": 1314.18,
+            "lottery": 1284.92
+          }
+        },
+        {
+          "seed": 8015,
+          "input_sha256": "a2b40c959016f4c3c6d97e60013e63fb209d2d9dda66c49795bd83ad7a05bf2a",
+          "n": 1878,
+          "delta_ap": 0.004099,
+          "excess": 33,
+          "fixed_cost": 1118,
+          "raw_cost": 1080,
+          "guard_cost": 1096,
+          "admitted": 281,
+          "slots": 70,
+          "normal": {
+            "value": 1053.64,
+            "lowest": 1068.82,
+            "highest": 1109.64,
+            "lottery": 1079.12
+          },
+          "stress": {
+            "value": 1098.94,
+            "lowest": 1090.96,
+            "highest": 1141.5,
+            "lottery": 1104.26
+          }
+        },
+        {
+          "seed": 8016,
+          "input_sha256": "41ce90eecbd9f24637e3fa37d904b94750bbe59b47d76905784ff2e0d91a1902",
+          "n": 1897,
+          "delta_ap": 0.026574,
+          "excess": 54,
+          "fixed_cost": 1242,
+          "raw_cost": 1156,
+          "guard_cost": 1235,
+          "admitted": 284,
+          "slots": 71,
+          "normal": {
+            "value": 1184.76,
+            "lowest": 1212.28,
+            "highest": 1235.96,
+            "lottery": 1216.86
+          },
+          "stress": {
+            "value": 1221.3,
+            "lowest": 1234.6,
+            "highest": 1271.84,
+            "lottery": 1237.26
+          }
+        },
+        {
+          "seed": 8017,
+          "input_sha256": "ba34186a324c37a95219df2121bc34e4c185995ce5ca98da2bc40acc10a31914",
+          "n": 1689,
+          "delta_ap": 0.010122,
+          "excess": 46,
+          "fixed_cost": 947,
+          "raw_cost": 876,
+          "guard_cost": 942,
+          "admitted": 253,
+          "slots": 63,
+          "normal": {
+            "value": 896.8,
+            "lowest": 921.18,
+            "highest": 953.96,
+            "lottery": 920.98
+          },
+          "stress": {
+            "value": 928.42,
+            "lowest": 939.06,
+            "highest": 989.6,
+            "lottery": 944.38
+          }
+        },
+        {
+          "seed": 8018,
+          "input_sha256": "49aa525b8d24e98a76726129e404a6c23f8ad4a7589b4503b64c4b16826e08a7",
+          "n": 1796,
+          "delta_ap": 0.005074,
+          "excess": 54,
+          "fixed_cost": 1041,
+          "raw_cost": 969,
+          "guard_cost": 1013,
+          "admitted": 269,
+          "slots": 67,
+          "normal": {
+            "value": 968.76,
+            "lowest": 998.08,
+            "highest": 1030.94,
+            "lottery": 1006.82
+          },
+          "stress": {
+            "value": 1007.34,
+            "lowest": 1020.64,
+            "highest": 1057.88,
+            "lottery": 1033.94
+          }
+        },
+        {
+          "seed": 8019,
+          "input_sha256": "8e95b5289fd84e36d63910b3463a4498ee976b14874066c5da9f3013c0cae689",
+          "n": 1919,
+          "delta_ap": 0.020044,
+          "excess": 21,
+          "fixed_cost": 1225,
+          "raw_cost": 1160,
+          "guard_cost": 1188,
+          "admitted": 287,
+          "slots": 71,
+          "normal": {
+            "value": 1138.92,
+            "lowest": 1158.36,
+            "highest": 1221.6,
+            "lottery": 1173.64
+          },
+          "stress": {
+            "value": 1176.96,
+            "lowest": 1176.96,
+            "highest": 1256.76,
+            "lottery": 1198.24
+          }
+        },
+        {
+          "seed": 8020,
+          "input_sha256": "1697a129e4767700892cdea90b3c337552a49dfbc83f3238ce6b15d17c0faabd",
+          "n": 1848,
+          "delta_ap": 0.032294,
+          "excess": 40,
+          "fixed_cost": 1166,
+          "raw_cost": 1074,
+          "guard_cost": 1111,
+          "admitted": 277,
+          "slots": 69,
+          "normal": {
+            "value": 1074.2,
+            "lowest": 1091.8,
+            "highest": 1147.94,
+            "lottery": 1113.12
+          },
+          "stress": {
+            "value": 1125.26,
+            "lowest": 1111.96,
+            "highest": 1189.1,
+            "lottery": 1138.56
+          }
+        },
+        {
+          "seed": 8021,
+          "input_sha256": "18ad3adc9f1491d0d2e7a7ed62c7046c6d652283beb90c3888b532576580a555",
+          "n": 1767,
+          "delta_ap": 0.011151,
+          "excess": 14,
+          "fixed_cost": 1097,
+          "raw_cost": 1062,
+          "guard_cost": 1048,
+          "admitted": 265,
+          "slots": 66,
+          "normal": {
+            "value": 1015.12,
+            "lowest": 1021.8,
+            "highest": 1035.48,
+            "lottery": 1042.44
+          },
+          "stress": {
+            "value": 1066.96,
+            "lowest": 1053.66,
+            "highest": 1069.62,
+            "lottery": 1069.62
+          }
+        },
+        {
+          "seed": 8022,
+          "input_sha256": "e16347e04322d8083d6427ccb1d6724f8ee6215f2a4ea5cc6ee9a5214010754b",
+          "n": 1830,
+          "delta_ap": 0.031824,
+          "excess": 43,
+          "fixed_cost": 1188,
+          "raw_cost": 1109,
+          "guard_cost": 1185,
+          "admitted": 274,
+          "slots": 68,
+          "normal": {
+            "value": 1143.32,
+            "lowest": 1165.08,
+            "highest": 1209.56,
+            "lottery": 1185.34
+          },
+          "stress": {
+            "value": 1186.64,
+            "lowest": 1183.98,
+            "highest": 1250.48,
+            "lottery": 1221.22
+          }
+        },
+        {
+          "seed": 8023,
+          "input_sha256": "5738ff2c0037cb45a63106e5031243236e305861c8ea06e40c8e774013a93ef1",
+          "n": 1808,
+          "delta_ap": 0.017144,
+          "excess": 26,
+          "fixed_cost": 1139,
+          "raw_cost": 1083,
+          "guard_cost": 1120,
+          "admitted": 271,
+          "slots": 67,
+          "normal": {
+            "value": 1072.28,
+            "lowest": 1086.12,
+            "highest": 1129.92,
+            "lottery": 1103.12
+          },
+          "stress": {
+            "value": 1106.36,
+            "lowest": 1111.68,
+            "highest": 1167.54,
+            "lottery": 1122.32
+          }
+        },
+        {
+          "seed": 8024,
+          "input_sha256": "35ed98b0a0185f0b5869c96014629128d1048d96c0f78b0f54752d2eb176fec9",
+          "n": 1758,
+          "delta_ap": 0.011512,
+          "excess": 39,
+          "fixed_cost": 1158,
+          "raw_cost": 1140,
+          "guard_cost": 1157,
+          "admitted": 263,
+          "slots": 65,
+          "normal": {
+            "value": 1115.76,
+            "lowest": 1130.12,
+            "highest": 1154.64,
+            "lottery": 1142.98
+          },
+          "stress": {
+            "value": 1155.36,
+            "lowest": 1150.04,
+            "highest": 1187.28,
+            "lottery": 1168.66
+          }
+        },
+        {
+          "seed": 8025,
+          "input_sha256": "4c3923acafe9c55306cd9a812658c6eab3af0a707253c2d50df3a2893d32a343",
+          "n": 1869,
+          "delta_ap": 0.005058,
+          "excess": 15,
+          "fixed_cost": 1219,
+          "raw_cost": 1127,
+          "guard_cost": 1147,
+          "admitted": 280,
+          "slots": 70,
+          "normal": {
+            "value": 1106.96,
+            "lowest": 1125.48,
+            "highest": 1145.4,
+            "lottery": 1134.24
+          },
+          "stress": {
+            "value": 1155.26,
+            "lowest": 1152.6,
+            "highest": 1184.52,
+            "lottery": 1168.56
+          }
+        },
+        {
+          "seed": 8026,
+          "input_sha256": "63265a39f0928abc0b1c4495dd4f4b67ab248b08363ed12098417e04195be2f5",
+          "n": 1891,
+          "delta_ap": 0.014295,
+          "excess": 43,
+          "fixed_cost": 1220,
+          "raw_cost": 1167,
+          "guard_cost": 1208,
+          "admitted": 283,
+          "slots": 70,
+          "normal": {
+            "value": 1170.28,
+            "lowest": 1178.64,
+            "highest": 1240.68,
+            "lottery": 1203.88
+          },
+          "stress": {
+            "value": 1221.58,
+            "lowest": 1200.3,
+            "highest": 1272.12,
+            "lottery": 1237.54
+          }
+        },
+        {
+          "seed": 8027,
+          "input_sha256": "12d41c1e50c23a4e1ca981e96d7fd30d8df655c4814586fd4488be0af7d24319",
+          "n": 1790,
+          "delta_ap": 0.017949,
+          "excess": 11,
+          "fixed_cost": 1182,
+          "raw_cost": 1106,
+          "guard_cost": 1137,
+          "admitted": 268,
+          "slots": 67,
+          "normal": {
+            "value": 1095.08,
+            "lowest": 1126.9,
+            "highest": 1155.28,
+            "lottery": 1118.6
+          },
+          "stress": {
+            "value": 1136.66,
+            "lowest": 1147.3,
+            "highest": 1187.2,
+            "lottery": 1152.62
+          }
+        },
+        {
+          "seed": 8028,
+          "input_sha256": "86d5a9f96376ab964d8a86ea47e2e91e5bd323d7e3b3cebfa17b37a12948ae00",
+          "n": 1764,
+          "delta_ap": 0.009896,
+          "excess": 34,
+          "fixed_cost": 1140,
+          "raw_cost": 1041,
+          "guard_cost": 1105,
+          "admitted": 264,
+          "slots": 66,
+          "normal": {
+            "value": 1066.32,
+            "lowest": 1082.66,
+            "highest": 1108.44,
+            "lottery": 1101.48
+          },
+          "stress": {
+            "value": 1110.66,
+            "lowest": 1105.34,
+            "highest": 1142.58,
+            "lottery": 1134.6
+          }
+        },
+        {
+          "seed": 8029,
+          "input_sha256": "cf8a5ac2826922ac41667546d440ad7ee0fc02c495ffc9eeb2f4425376020937",
+          "n": 1755,
+          "delta_ap": 0.019163,
+          "excess": 37,
+          "fixed_cost": 1083,
+          "raw_cost": 1035,
+          "guard_cost": 1054,
+          "admitted": 263,
+          "slots": 65,
+          "normal": {
+            "value": 1009.28,
+            "lowest": 1031.52,
+            "highest": 1061.8,
+            "lottery": 1030.76
+          },
+          "stress": {
+            "value": 1044.38,
+            "lowest": 1041.72,
+            "highest": 1094.92,
+            "lottery": 1060.34
+          }
+        }
+      ],
+      "summary": {
+        "windows": 30,
+        "feasible": 29,
+        "overflow": 30,
+        "graph_better": 30,
+        "mean_delta_ap": 0.017927,
+        "guard_minus_fixed": {
+          "wins": 27,
+          "ties": 1,
+          "mean_per_1000": -14.7282,
+          "range_10_90": [
+            -29.9105,
+            -1.4252
+          ]
+        },
+        "normal_value_minus_lowest": {
+          "wins": 29,
+          "ties": 0,
+          "mean_per_1000": -9.8146,
+          "range_10_90": [
+            -14.8707,
+            -5.3764
+          ]
+        },
+        "stress_value_minus_lowest": {
+          "wins": 10,
+          "ties": 2,
+          "mean_per_1000": 1.5576,
+          "range_10_90": [
+            -6.0152,
+            7.4297
+          ]
+        }
+      }
+    },
+    "shift": {
+      "records": [
+        {
+          "seed": 8000,
+          "input_sha256": "0eef9a9ab0952db61e3ec36ec719a6ea4093c283925f22676abe38560cdd4deb",
+          "n": 1983,
+          "delta_ap": -0.029806,
+          "excess": 18,
+          "fixed_cost": 697,
+          "raw_cost": 688,
+          "guard_cost": 677,
+          "admitted": 297,
+          "slots": 74,
+          "normal": {
+            "value": 625.16,
+            "lowest": 641.88,
+            "highest": 656.58,
+            "lottery": 644.2
+          },
+          "stress": {
+            "value": 663.92,
+            "lowest": 661.26,
+            "highest": 685.2,
+            "lottery": 666.58
+          }
+        },
+        {
+          "seed": 8001,
+          "input_sha256": "321f390bd967fa325d23a457b35b292178db56b33f17d6925a0f224da7ed9629",
+          "n": 1896,
+          "delta_ap": -0.008649,
+          "excess": 48,
+          "fixed_cost": 533,
+          "raw_cost": 559,
+          "guard_cost": 532,
+          "admitted": 284,
+          "slots": 71,
+          "normal": {
+            "value": 480.6,
+            "lowest": 490.08,
+            "highest": 509.42,
+            "lottery": 503.86
+          },
+          "stress": {
+            "value": 515.64,
+            "lowest": 507.66,
+            "highest": 542.24,
+            "lottery": 520.96
+          }
+        },
+        {
+          "seed": 8002,
+          "input_sha256": "5c34c6bb54ca3a169320674b154708256912ec0605204aca92a69b1ac386a6bf",
+          "n": 1747,
+          "delta_ap": 0.003363,
+          "excess": 9,
+          "fixed_cost": 489,
+          "raw_cost": 511,
+          "guard_cost": 502,
+          "admitted": 262,
+          "slots": 65,
+          "normal": {
+            "value": 451.48,
+            "lowest": 465.6,
+            "highest": 501.62,
+            "lottery": 466.72
+          },
+          "stress": {
+            "value": 479.08,
+            "lowest": 481.74,
+            "highest": 524.3,
+            "lottery": 487.06
+          }
+        },
+        {
+          "seed": 8003,
+          "input_sha256": "2c4463768705ee6590fb98ba523f89f9649db6c3052a170d5b16607f4aa92915",
+          "n": 1853,
+          "delta_ap": -0.008,
+          "excess": 34,
+          "fixed_cost": 583,
+          "raw_cost": 621,
+          "guard_cost": 594,
+          "admitted": 277,
+          "slots": 69,
+          "normal": {
+            "value": 540.96,
+            "lowest": 559.76,
+            "highest": 584.62,
+            "lottery": 565.9
+          },
+          "stress": {
+            "value": 571.02,
+            "lowest": 573.68,
+            "highest": 616.24,
+            "lottery": 584.32
+          }
+        },
+        {
+          "seed": 8004,
+          "input_sha256": "d321de2939fcae7acb3a169f97399f468bae36a5977cc16cc72b16e1f5782100",
+          "n": 1814,
+          "delta_ap": -0.013637,
+          "excess": 28,
+          "fixed_cost": 572,
+          "raw_cost": 621,
+          "guard_cost": 600,
+          "admitted": 272,
+          "slots": 68,
+          "normal": {
+            "value": 549.04,
+            "lowest": 575.92,
+            "highest": 583.32,
+            "lottery": 563.5
+          },
+          "stress": {
+            "value": 580.36,
+            "lowest": 596.32,
+            "highest": 606.96,
+            "lottery": 580.36
+          }
+        },
+        {
+          "seed": 8005,
+          "input_sha256": "fcdcae8e294309af43d20532a8b48968dd09c4856ba8c51b30360038d2637842",
+          "n": 1796,
+          "delta_ap": -0.025718,
+          "excess": 37,
+          "fixed_cost": 525,
+          "raw_cost": 559,
+          "guard_cost": 529,
+          "admitted": 269,
+          "slots": 67,
+          "normal": {
+            "value": 477.8,
+            "lowest": 490.22,
+            "highest": 498.5,
+            "lottery": 493.76
+          },
+          "stress": {
+            "value": 507.38,
+            "lowest": 499.4,
+            "highest": 523.34,
+            "lottery": 515.36
+          }
+        },
+        {
+          "seed": 8006,
+          "input_sha256": "37d24d095393e96e295ffeb7dd992a8f810d8a4de1735712edac94cdfe7b3564",
+          "n": 1859,
+          "delta_ap": -0.01912,
+          "excess": 40,
+          "fixed_cost": 639,
+          "raw_cost": 667,
+          "guard_cost": 648,
+          "admitted": 278,
+          "slots": 69,
+          "normal": {
+            "value": 594.96,
+            "lowest": 598.78,
+            "highest": 634.46,
+            "lottery": 619.22
+          },
+          "stress": {
+            "value": 625.02,
+            "lowest": 614.38,
+            "highest": 659.6,
+            "lottery": 635.66
+          }
+        },
+        {
+          "seed": 8007,
+          "input_sha256": "d54c99c0e59fec07e7acd130206f13b141bef16ab69c59c4bb87ac1e6aea8137",
+          "n": 1774,
+          "delta_ap": -0.013133,
+          "excess": 51,
+          "fixed_cost": 561,
+          "raw_cost": 580,
+          "guard_cost": 571,
+          "admitted": 266,
+          "slots": 66,
+          "normal": {
+            "value": 524.2,
+            "lowest": 541.42,
+            "highest": 560.76,
+            "lottery": 548.86
+          },
+          "stress": {
+            "value": 558.04,
+            "lowest": 566.02,
+            "highest": 584.64,
+            "lottery": 566.02
+          }
+        },
+        {
+          "seed": 8008,
+          "input_sha256": "8b2ef832f978adfde15bdd50afe7e241a8839f1b09c6999f29ee5d5ed1907bc3",
+          "n": 1866,
+          "delta_ap": -0.022379,
+          "excess": 59,
+          "fixed_cost": 612,
+          "raw_cost": 646,
+          "blocked": "fixed_alone_exceeds_capacity"
+        },
+        {
+          "seed": 8009,
+          "input_sha256": "07b3ee248ef85f166961d65b7970e4557d5e40c80745921133a05cd974d44c19",
+          "n": 1856,
+          "delta_ap": -0.034003,
+          "excess": 45,
+          "fixed_cost": 579,
+          "raw_cost": 587,
+          "blocked": "fixed_alone_exceeds_capacity"
+        },
+        {
+          "seed": 8010,
+          "input_sha256": "468f63d1cab054f35cf8c5ad03ed501afd50002f9d45edc9716553484f6f679d",
+          "n": 1791,
+          "delta_ap": -0.043771,
+          "excess": 68,
+          "fixed_cost": 546,
+          "raw_cost": 583,
+          "blocked": "fixed_alone_exceeds_capacity"
+        },
+        {
+          "seed": 8011,
+          "input_sha256": "36d32def80f1f5779ef54e04f309f1940dca78afd4a2996945d734f2fc8f1bff",
+          "n": 1706,
+          "delta_ap": -0.029216,
+          "excess": 16,
+          "fixed_cost": 540,
+          "raw_cost": 531,
+          "guard_cost": 536,
+          "admitted": 255,
+          "slots": 63,
+          "normal": {
+            "value": 490.8,
+            "lowest": 499.94,
+            "highest": 516.82,
+            "lottery": 507.72
+          },
+          "stress": {
+            "value": 522.42,
+            "lowest": 517.1,
+            "highest": 543.7,
+            "lottery": 530.4
+          }
+        },
+        {
+          "seed": 8012,
+          "input_sha256": "94956964b81e544938f32804a64c9670c42c991ccee488356ccb257113c256c0",
+          "n": 1966,
+          "delta_ap": -0.021691,
+          "excess": 63,
+          "fixed_cost": 580,
+          "raw_cost": 605,
+          "guard_cost": 584,
+          "admitted": 294,
+          "slots": 73,
+          "normal": {
+            "value": 524.96,
+            "lowest": 533.76,
+            "highest": 565.86,
+            "lottery": 538.02
+          },
+          "stress": {
+            "value": 552.98,
+            "lowest": 550.32,
+            "highest": 590.22,
+            "lottery": 558.3
+          }
+        },
+        {
+          "seed": 8013,
+          "input_sha256": "e5acc914393227c31c99158eafd1cbc11dbd0c2762cf7e125a859e8ba608d363",
+          "n": 1836,
+          "delta_ap": -0.020205,
+          "excess": 32,
+          "fixed_cost": 586,
+          "raw_cost": 603,
+          "guard_cost": 585,
+          "admitted": 275,
+          "slots": 68,
+          "normal": {
+            "value": 542.16,
+            "lowest": 553.28,
+            "highest": 565.28,
+            "lottery": 564.46
+          },
+          "stress": {
+            "value": 583.98,
+            "lowest": 578.66,
+            "highest": 594.62,
+            "lottery": 589.3
+          }
+        },
+        {
+          "seed": 8014,
+          "input_sha256": "dce8e993a200405b4b3f18203ad1fb13cc86393e6313cf2761d9820817fb5722",
+          "n": 1768,
+          "delta_ap": -0.017528,
+          "excess": 49,
+          "fixed_cost": 555,
+          "raw_cost": 591,
+          "guard_cost": 556,
+          "admitted": 265,
+          "slots": 66,
+          "normal": {
+            "value": 501.08,
+            "lowest": 530.48,
+            "highest": 557.94,
+            "lottery": 544.92
+          },
+          "stress": {
+            "value": 524.42,
+            "lowest": 540.38,
+            "highest": 585.6,
+            "lottery": 561.66
+          }
+        },
+        {
+          "seed": 8015,
+          "input_sha256": "a8c930c059e55377239a94c72c918272d3bed2f33859fb327e3cf05e27702044",
+          "n": 1704,
+          "delta_ap": -0.043378,
+          "excess": 30,
+          "fixed_cost": 486,
+          "raw_cost": 492,
+          "guard_cost": 483,
+          "admitted": 255,
+          "slots": 63,
+          "normal": {
+            "value": 435.48,
+            "lowest": 445.6,
+            "highest": 457.06,
+            "lottery": 460.54
+          },
+          "stress": {
+            "value": 464.1,
+            "lowest": 461.44,
+            "highest": 485.38,
+            "lottery": 485.38
+          }
+        },
+        {
+          "seed": 8016,
+          "input_sha256": "b2b159bd89ebf6766d6ae693e1f3514d13d86f7e0bb59e818f9687c06ba6a519",
+          "n": 1861,
+          "delta_ap": -0.024237,
+          "excess": 42,
+          "fixed_cost": 583,
+          "raw_cost": 607,
+          "guard_cost": 579,
+          "admitted": 279,
+          "slots": 69,
+          "normal": {
+            "value": 519.0,
+            "lowest": 533.02,
+            "highest": 557.14,
+            "lottery": 545.88
+          },
+          "stress": {
+            "value": 540.06,
+            "lowest": 545.38,
+            "highest": 585.28,
+            "lottery": 564.0
+          }
+        },
+        {
+          "seed": 8017,
+          "input_sha256": "5f565728f11943c1d8d80ef87c9305411de147d1f1b642d95d6a053becc5b413",
+          "n": 1905,
+          "delta_ap": -0.042338,
+          "excess": 57,
+          "fixed_cost": 579,
+          "raw_cost": 568,
+          "guard_cost": 588,
+          "admitted": 285,
+          "slots": 71,
+          "normal": {
+            "value": 541.24,
+            "lowest": 547.24,
+            "highest": 581.46,
+            "lottery": 556.76
+          },
+          "stress": {
+            "value": 582.28,
+            "lowest": 574.3,
+            "highest": 608.88,
+            "lottery": 579.62
+          }
+        },
+        {
+          "seed": 8018,
+          "input_sha256": "dd1533f804a3be7ae5ee76ba30c750f711cb29bd7a5fc091eb4d7c6957e4d2dd",
+          "n": 1872,
+          "delta_ap": -0.014221,
+          "excess": 36,
+          "fixed_cost": 633,
+          "raw_cost": 635,
+          "guard_cost": 634,
+          "admitted": 280,
+          "slots": 70,
+          "normal": {
+            "value": 573.08,
+            "lowest": 581.16,
+            "highest": 612.72,
+            "lottery": 610.4
+          },
+          "stress": {
+            "value": 594.38,
+            "lowest": 591.72,
+            "highest": 631.62,
+            "lottery": 626.3
+          }
+        },
+        {
+          "seed": 8019,
+          "input_sha256": "af789a3479e7fe1bd62a6cfc60dabe409e89dec63911bc5389838371bf4a8f31",
+          "n": 1865,
+          "delta_ap": 0.006179,
+          "excess": 22,
+          "fixed_cost": 578,
+          "raw_cost": 597,
+          "guard_cost": 589,
+          "admitted": 279,
+          "slots": 69,
+          "normal": {
+            "value": 539.44,
+            "lowest": 552.06,
+            "highest": 570.72,
+            "lottery": 555.92
+          },
+          "stress": {
+            "value": 574.0,
+            "lowest": 568.68,
+            "highest": 600.6,
+            "lottery": 579.32
+          }
+        },
+        {
+          "seed": 8020,
+          "input_sha256": "109a20d4913e5f8af4e503e5c8fcd8d20a98f83b96da2d6ee24db6d7fc3d586a",
+          "n": 1854,
+          "delta_ap": -0.017409,
+          "excess": 21,
+          "fixed_cost": 436,
+          "raw_cost": 474,
+          "guard_cost": 453,
+          "admitted": 278,
+          "slots": 69,
+          "normal": {
+            "value": 403.44,
+            "lowest": 418.18,
+            "highest": 416.78,
+            "lottery": 415.48
+          },
+          "stress": {
+            "value": 438.0,
+            "lowest": 435.34,
+            "highest": 440.66,
+            "lottery": 435.34
+          }
+        },
+        {
+          "seed": 8021,
+          "input_sha256": "3f8c32d95bad03bd0e50ef3e724e97dc59466fde1a4f52b463178424c4d2b842",
+          "n": 1780,
+          "delta_ap": -0.010895,
+          "excess": 25,
+          "fixed_cost": 589,
+          "raw_cost": 578,
+          "guard_cost": 595,
+          "admitted": 267,
+          "slots": 66,
+          "normal": {
+            "value": 540.08,
+            "lowest": 558.22,
+            "highest": 572.04,
+            "lottery": 557.88
+          },
+          "stress": {
+            "value": 563.42,
+            "lowest": 574.06,
+            "highest": 592.68,
+            "lottery": 576.72
+          }
+        },
+        {
+          "seed": 8022,
+          "input_sha256": "80c835e8c24ad10b1f7a3b58dc99436da029a6c2a8b1ca292341748e559d1875",
+          "n": 1672,
+          "delta_ap": 0.014795,
+          "excess": 27,
+          "fixed_cost": 628,
+          "raw_cost": 637,
+          "guard_cost": 631,
+          "admitted": 250,
+          "slots": 62,
+          "normal": {
+            "value": 579.76,
+            "lowest": 590.98,
+            "highest": 625.94,
+            "lottery": 611.42
+          },
+          "stress": {
+            "value": 602.14,
+            "lowest": 602.14,
+            "highest": 647.36,
+            "lottery": 623.42
+          }
+        },
+        {
+          "seed": 8023,
+          "input_sha256": "661d4a1514d887dabf18036f6ef2f54af0e2fa247f0a8f5e8235b8ce90350f3f",
+          "n": 1842,
+          "delta_ap": -0.02278,
+          "excess": 49,
+          "fixed_cost": 565,
+          "raw_cost": 594,
+          "guard_cost": 566,
+          "admitted": 276,
+          "slots": 69,
+          "normal": {
+            "value": 512.96,
+            "lowest": 540.82,
+            "highest": 552.7,
+            "lottery": 536.52
+          },
+          "stress": {
+            "value": 543.02,
+            "lowest": 561.64,
+            "highest": 577.6,
+            "lottery": 556.32
+          }
+        },
+        {
+          "seed": 8024,
+          "input_sha256": "f56c862d03916798a1c471689349299694c66f644b92eb9aade3b69fd76ccece",
+          "n": 1894,
+          "delta_ap": -0.042564,
+          "excess": 85,
+          "fixed_cost": 521,
+          "raw_cost": 565,
+          "blocked": "fixed_alone_exceeds_capacity"
+        },
+        {
+          "seed": 8025,
+          "input_sha256": "8aa57858162ffbf7fcddcb43a0879590bcc74f8188aad5d300eac0c2dba86966",
+          "n": 1824,
+          "delta_ap": -0.030451,
+          "excess": 38,
+          "fixed_cost": 577,
+          "raw_cost": 622,
+          "guard_cost": 598,
+          "admitted": 273,
+          "slots": 68,
+          "normal": {
+            "value": 542.4,
+            "lowest": 560.86,
+            "highest": 588.68,
+            "lottery": 558.2
+          },
+          "stress": {
+            "value": 567.72,
+            "lowest": 573.04,
+            "highest": 610.28,
+            "lottery": 570.38
+          }
+        },
+        {
+          "seed": 8026,
+          "input_sha256": "5d4f128acf981fbb47b505c8006f41fca80c3317d75d4b42086985c02f83a36e",
+          "n": 1754,
+          "delta_ap": -0.011888,
+          "excess": 33,
+          "fixed_cost": 570,
+          "raw_cost": 605,
+          "guard_cost": 579,
+          "admitted": 263,
+          "slots": 65,
+          "normal": {
+            "value": 530.8,
+            "lowest": 542.94,
+            "highest": 552.02,
+            "lottery": 543.48
+          },
+          "stress": {
+            "value": 561.4,
+            "lowest": 564.06,
+            "highest": 574.7,
+            "lottery": 564.06
+          }
+        },
+        {
+          "seed": 8027,
+          "input_sha256": "4888bc583005ae35b87d6f8ea53a67ecec67e9a2c4d78564d42f2d95ef36d843",
+          "n": 1821,
+          "delta_ap": -0.025516,
+          "excess": 31,
+          "fixed_cost": 527,
+          "raw_cost": 523,
+          "guard_cost": 527,
+          "admitted": 273,
+          "slots": 68,
+          "normal": {
+            "value": 479.52,
+            "lowest": 489.34,
+            "highest": 519.46,
+            "lottery": 498.86
+          },
+          "stress": {
+            "value": 515.34,
+            "lowest": 512.68,
+            "highest": 544.6,
+            "lottery": 518.0
+          }
+        },
+        {
+          "seed": 8028,
+          "input_sha256": "6425e960ad27abc4ae2463e30af3747cced84c138b887b927385a5c8f350f1e3",
+          "n": 1749,
+          "delta_ap": -0.009193,
+          "excess": 12,
+          "fixed_cost": 555,
+          "raw_cost": 564,
+          "guard_cost": 559,
+          "admitted": 262,
+          "slots": 65,
+          "normal": {
+            "value": 508.48,
+            "lowest": 524.96,
+            "highest": 541.06,
+            "lottery": 538.16
+          },
+          "stress": {
+            "value": 536.08,
+            "lowest": 541.4,
+            "highest": 568.0,
+            "lottery": 557.36
+          }
+        },
+        {
+          "seed": 8029,
+          "input_sha256": "51e7521516b38d5ca71d7295a8f9000829d45a9de10762e413e03daded373c33",
+          "n": 1786,
+          "delta_ap": -0.001563,
+          "excess": 14,
+          "fixed_cost": 508,
+          "raw_cost": 522,
+          "guard_cost": 529,
+          "admitted": 267,
+          "slots": 66,
+          "normal": {
+            "value": 478.72,
+            "lowest": 486.74,
+            "highest": 515.22,
+            "lottery": 494.18
+          },
+          "stress": {
+            "value": 508.06,
+            "lowest": 497.42,
+            "highest": 534.66,
+            "lottery": 513.38
+          }
+        }
+      ],
+      "summary": {
+        "windows": 30,
+        "feasible": 26,
+        "overflow": 30,
+        "graph_better": 3,
+        "mean_delta_ap": -0.019298,
+        "guard_minus_fixed": {
+          "wins": 6,
+          "ties": 1,
+          "mean_per_1000": 3.2088,
+          "range_10_90": [
+            -1.955,
+            10.3413
+          ]
+        },
+        "normal_value_minus_lowest": {
+          "wins": 26,
+          "ties": 0,
+          "mean_per_1000": -7.7578,
+          "range_10_90": [
+            -12.5045,
+            -4.3962
+          ]
+        },
+        "stress_value_minus_lowest": {
+          "wins": 11,
+          "ties": 1,
+          "mean_per_1000": -0.3746,
+          "range_10_90": [
+            -7.3879,
+            4.326
+          ]
+        }
+      }
+    }
+  }
+}

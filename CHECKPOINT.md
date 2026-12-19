@@ -1,5 +1,11 @@
 # 阿基米达风险决策实验室 · 当前检查点与唯一主要待办
 
+## 当前增量研究（2026-12-19）
+
+从已审阅起点 `80ee1ce` 延续关系图基线，完成[共享设备与复核预算](studies/review-study.md)和[故障恢复](studies/review-recovery.md)的本地复算。研究入口为 `risklab.review_study`，冻结输入、策略和逐批记录见[保存结果](artifacts/rc1/review-study/result.json)。保留 12% 无解、晚窗超限、固定规则超限整批阻断与证据失效反例。复核分配和 SQLite 工具均限于合成环境。无新增依赖、升版或调度。
+
+恢复先核对[同提交 CI](https://github.com/ArchimeDAs0612/archimeda-risk-lab/actions/workflows/check.yml)及 [Pages 来源](https://archimedas0612.github.io/archimeda-risk-lab/site-provenance.json)中的 commit 与资产摘要。后续研究优先检验复核可靠性估计偏差、逐笔到达下的动态配额，保留此前行为长窗和知识消费验收待办。本人独立练习仍待完成。
+
 ## 本轮研究交接（2026-11-22）
 
 上轮公开起点为 `fa0f875`。本轮三个独立合成实验已在本地从固定输入运行。观察机制和选模用三个种子，时序模型含同计数打乱及机制反转，规则证据含版本回放与缺测。各项目的精确结果和重跑命令由[专题目录](studies/README.md)索引。依赖沿用既有锁文件。个人知识同步和面试材料留在私有工作区。

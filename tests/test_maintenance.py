@@ -108,6 +108,7 @@ class MaintenanceTests(unittest.TestCase):
         docs += sorted(p.relative_to(ROOT).as_posix() for p in (ROOT/'studies').glob('*.md'))
         self.assertEqual({p for p in docs if p.startswith('studies/')}, {
             'studies/README.md', 'studies/payment-cases.md', 'studies/strategy-replay.md',
+            'studies/review-study.md', 'studies/review-recovery.md',
             'studies/models-patterns.md', 'studies/field-governance.md',
             'studies/field-workflow.md', 'studies/external-credit.md',
             'studies/observation-study.md', 'studies/rule-evidence.md', 'studies/sequence-order.md'})

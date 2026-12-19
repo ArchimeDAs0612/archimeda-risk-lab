@@ -3,7 +3,9 @@ from bisect import bisect_right
 import itertools
 import json
 from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 
 from scripts.review_delay_audit import (
     GRID, Window, analyze, digest, first_ambiguous, first_switch, minimum_delay,
@@ -97,6 +99,19 @@ class ExhaustiveChecks(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "incumbent exceeds capacity"):
             w.replay((3000, 5))
 
+    def test_wrong_path_and_symbolic_link_rejected_before_reading(self):
+        with TemporaryDirectory() as folder:
+            root = Path(folder).resolve()
+            other = root / "another.json"
+            other.write_text("not the benchmark", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "bundled review snapshot"):
+                analyze(other)
+            link = root / "result.json"
+            link.symlink_to(other)
+            with patch("scripts.review_delay_audit.SNAPSHOT", link):
+                with self.assertRaisesRegex(ValueError, "without symbolic links"):
+                    analyze(link)
+
     def test_no_feasible_or_ambiguous_input(self):
         with self.assertRaises(ValueError):
             winner({}, set())
@@ -171,7 +186,8 @@ class FrozenCase(unittest.TestCase):
                         if (rank[0] - 7*unknown, *rank[1:]) < ranks[selected]:
                             first_uncertain = lag
                             break
-            self.assertEqual((first_uncertain, first_changed), expected)
+            self.assertEqual(first_uncertain, expected[0])
+            self.assertEqual(first_changed, expected[1])
             self.assertEqual(record["first_ambiguous"]["extra"], first_uncertain)
             switch = record["first_switch"]
             self.assertEqual(switch["extra"], first_changed)

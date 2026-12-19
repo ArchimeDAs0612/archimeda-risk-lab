@@ -15,6 +15,7 @@ from threadpoolctl import threadpool_limits
 
 GRID = tuple(product([*range(800, 4201, 200), 10000], [0, 1, 3, 5, 8]))
 WINDOWS = ("train", "select", "stable", "shift")
+SNAPSHOT = Path(__file__).resolve().parents[1] / "artifacts/rc1/review-study/result.json"
 AS_OF = 13000
 LAG = 50
 MAX_EXTRA = 3000  # All select labels are pending by this point.
@@ -40,7 +41,9 @@ def reconstruct(seed, w):
     for i in range((650, 380, 400, 400)[w]):
         device = f"w{w}d{i}"
         big = rng.uniform() < .23
-        rate = (.015 if w == 3 else .60) if big else .055
+        rate = .055
+        if big:
+            rate = .015 if w == 3 else .60
         latent = int(rng.uniform() < rate)
         n = int(rng.integers(7, 17) if big else rng.integers(1, 5))
         for j in range(n):
@@ -50,8 +53,9 @@ def reconstruct(seed, w):
             marker, label, quality, lottery, review = rng.random(5).tolist()
             m = int(marker < .25)
             y = int(label < sigmoid(1.15*x + .65*m + 2.25*latent - 3.6))
-            rows.append(dict(id=key, device=device, t=t, matures=t+LAG, signal=x,
-                             marker=m, y=y, clear=quality < .55, lottery=lottery, draw=review))
+            rows.append({"id": key, "device": device, "t": t, "matures": t+LAG, "signal": x,
+                         "marker": m, "y": y, "clear": quality < .55, "lottery": lottery,
+                         "draw": review})
             edge = (key, device, t-10, t-10+int(rng.integers(350)))
             edges.extend([edge] * (1 + int(rng.uniform() < .20)))
     with closing(sqlite3.connect(":memory:")) as db:
@@ -101,10 +105,10 @@ class Window:
         admitted = self.fixed.union(top)
 
         def summarize(ids):
-            return dict(n=len(ids), cost=loss(ids, self.positive),
-                        false_positive=len(ids-self.positive), missed=len(self.positive-ids),
-                        ids_sha256=digest(sorted(ids)))
-        return dict(raw=summarize(union), guard=summarize(admitted), capacity=self.capacity)
+            return {"n": len(ids), "cost": loss(ids, self.positive),
+                    "false_positive": len(ids-self.positive), "missed": len(self.positive-ids),
+                    "ids_sha256": digest(sorted(ids))}
+        return {"raw": summarize(union), "guard": summarize(admitted), "capacity": self.capacity}
 
 
 def loss(ids, positive):
@@ -126,9 +130,9 @@ def frontier(window, stored):
     for pair in GRID:
         solo = window.flagged(pair)
         union = solo | window.fixed
-        table.append(dict(cut=pair[0], degree=pair[1], solo_n=len(solo),
-                          solo_cost=loss(solo, window.positive), union_n=len(union),
-                          union_cost=loss(union, window.positive)))
+        table.append({"cut": pair[0], "degree": pair[1], "solo_n": len(solo),
+                      "solo_cost": loss(solo, window.positive), "union_n": len(union),
+                      "union_cost": loss(union, window.positive)})
         if len(union) <= window.capacity:
             feasible[pair] = union
     check(table == stored["frontier"], "selection grid mismatch")
@@ -171,8 +175,8 @@ def minimum_delay(options, positive):
     pools = [ids for need, _, _, _, ids in challengers if need == k]
     check(sum(comb(len(ids), k) for ids in pools) <= 500000, "enumeration budget exceeded")
     flips = {subset for ids in pools for subset in combinations(ids, k)}
-    return dict(k=k, rival=list(rival), gap=gap, pool=len(pool), witness=pool[:k],
-                flip_sets=len(flips), uniform_sets=comb(len(positive), k))
+    return {"k": k, "rival": list(rival), "gap": gap, "pool": len(pool), "witness": pool[:k],
+            "flip_sets": len(flips), "uniform_sets": comb(len(positive), k)}
 
 
 def first_ambiguous(scenario_at, limit=MAX_EXTRA):
@@ -186,7 +190,8 @@ def first_ambiguous(scenario_at, limit=MAX_EXTRA):
             hi = mid
         else:
             lo = mid
-    return dict(extra=hi, previous=scenario_at(lo) if lo >= 0 else None, current=scenario_at(hi))
+    return {"extra": hi, "previous": scenario_at(lo) if lo >= 0 else None,
+            "current": scenario_at(hi)}
 
 
 def pending_at(rows, extra):
@@ -203,8 +208,8 @@ def first_switch(rows, options, positive, scenario_at):
     for extra in sorted(d for d in events if 0 <= d <= MAX_EXTRA):
         seen = positive - pending_at(rows, extra)
         if winner(options, seen) != target:
-            return dict(extra=extra, previous=scenario_at(extra-1) if extra else None,
-                        current=scenario_at(extra))
+            return {"extra": extra, "previous": scenario_at(extra-1) if extra else None,
+                    "current": scenario_at(extra)}
     return None
 
 
@@ -239,9 +244,9 @@ def run_one(stored):
     def scenario(unknown):
         seen = positive - unknown
         p = winner(options, seen)
-        return dict(pending=len(unknown), late_positive=len(positive & unknown), pair=list(p),
-                    possible_change=possible_rivals(options, seen, unknown),
-                    n=len(options[p]), full_cost=loss(options[p], positive))
+        return {"pending": len(unknown), "late_positive": len(positive & unknown), "pair": list(p),
+                "possible_change": possible_rivals(options, seen, unknown), "n": len(options[p]),
+                "full_cost": loss(options[p], positive)}
 
     def scenario_at(extra):
         return scenario(pending_at(data["select"], extra))
@@ -255,12 +260,12 @@ def run_one(stored):
     before, after = scenario(set(ids[:-1])), scenario(set(ids))
     alt = tuple(after["pair"])
     check(tuple(before["pair"]) == chosen and alt != chosen, "invalid witness")
-    bound["evidence"] = [dict(id=k, score=selection.scores[k][0], peers=selection.scores[k][1],
-                              incumbent=k in selection.fixed, mature_positive=k in positive,
-                              hit_before=k in options[chosen], hit_after=k in options[alt]) for k in ids]
+    bound["evidence"] = [{"id": k, "score": selection.scores[k][0], "peers": selection.scores[k][1],
+                          "incumbent": k in selection.fixed, "mature_positive": k in positive,
+                          "hit_before": k in options[chosen], "hit_after": k in options[alt]} for k in ids]
     bound["costs_if_missing_zero"] = [
-        dict(late=k, original=loss(options[chosen], positive-set(ids[:k])),
-             alternative=loss(options[alt], positive-set(ids[:k]))) for k in range(len(ids)+1)]
+        {"late": k, "original": loss(options[chosen], positive-set(ids[:k])),
+         "alternative": loss(options[alt], positive-set(ids[:k]))} for k in range(len(ids)+1)]
     windows = {}
     for name in ("stable", "shift"):
         window = Window(data[name], weights)
@@ -272,27 +277,31 @@ def run_one(stored):
             check((x["n"], x["cost"], x["ids_sha256"]) == (prior["n"], cost, prior["ids_sha256"]),
                   "out of time replay mismatch")
         changed = window.replay(alt)
-        windows[name] = dict(mature=base, delayed=changed,
-                             same_guard_ids=base["guard"]["ids_sha256"] == changed["guard"]["ids_sha256"])
-    return dict(seed=seed, inputs=stamps, fits=weights, capacity=selection.capacity,
-                accounts=len(selection.scores), positives=len(positive), grid=len(GRID),
-                feasible=len(options), mature=scenario(set()), common_extra_delay=delays,
-                first_ambiguous=boundary, first_switch=switch, minimum=bound,
-                one_fewer=before, delayed=after, late_windows=windows)
+        windows[name] = {"mature": base, "delayed": changed,
+                         "same_guard_ids": base["guard"]["ids_sha256"] == changed["guard"]["ids_sha256"]}
+    return {"seed": seed, "inputs": stamps, "fits": weights, "capacity": selection.capacity,
+            "accounts": len(selection.scores), "positives": len(positive), "grid": len(GRID),
+            "feasible": len(options), "mature": scenario(set()), "common_extra_delay": delays,
+            "first_ambiguous": boundary, "first_switch": switch, "minimum": bound,
+            "one_fewer": before, "delayed": after, "late_windows": windows}
 
 
 def analyze(path):
-    raw = path.read_bytes()
+    """Only read the fixed study in this checkout, never an arbitrary CLI path."""
+    check(path.absolute() == SNAPSHOT, "expected the bundled review snapshot")
+    check(SNAPSHOT.resolve(strict=True) == SNAPSHOT and SNAPSHOT.is_file(),
+          "expected a regular snapshot without symbolic links")
+    raw = SNAPSHOT.read_bytes()
     data = json.loads(raw)
     check(data["protocol"] == "synthetic-review-v1" and [r["seed"] for r in data["runs"]] == [317, 318, 319],
           "unexpected benchmark")
     with threadpool_limits(limits=1):
-        return dict(snapshot_sha256=hashlib.sha256(raw).hexdigest(),
-                    as_of=AS_OF, baseline_lag=LAG, unknown_rule="count as zero, retain all decisions",
-                    results=[run_one(run) for run in data["runs"]])
+        return {"snapshot_sha256": hashlib.sha256(raw).hexdigest(), "as_of": AS_OF,
+                "baseline_lag": LAG, "unknown_rule": "count as zero, retain all decisions",
+                "results": [run_one(run) for run in data["runs"]]}
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("snapshot", type=Path)
+    parser.add_argument("snapshot", type=Path, help="artifacts/rc1/review-study/result.json in this checkout")
     print(json.dumps(analyze(parser.parse_args().snapshot), indent=2, allow_nan=False))

@@ -64,6 +64,8 @@ class PublicationTests(unittest.TestCase):
                       'artifacts/rc1/field-tools/transcript.json','artifacts/rc1/field-tools/evaluation.json']
             for study in ('sequence-order', 'observation-study', 'rule-evidence'):
                 required.extend([f'artifacts/rc1/{study}/result.json', f'studies/{study}.md'])
+            required.extend(['artifacts/rc1/review-study/index.html', 'artifacts/rc1/review-study/result.json',
+                             'studies/review-study.md', 'studies/review-recovery.md'])
             for name in required:
                 p=root/name;p.parent.mkdir(parents=True,exist_ok=True);p.write_text('<a href="../README.md">Risk Decision Lab</a>')
             (root/'docs').mkdir()

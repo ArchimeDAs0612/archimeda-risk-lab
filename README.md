@@ -10,6 +10,14 @@ Lab把通用风险分析、算法建模、Pattern研究、策略设计与字段�
 
 独立模拟与代码，另有UCI公开信用数据的聚合实验；不含企业资料。软件版本 **0.3.0rc1**（公开预发布）。正式公开仓库：[archimeda-risk-lab](https://github.com/ArchimeDAs0612/archimeda-risk-lab) · **[在线静态 Demo](https://archimedas0612.github.io/archimeda-risk-lab/)** · [公开交付记录](docs/PUBLICATION_STATUS.md)。
 
+### 如果只能复核四分之一的拦截，先看谁？
+
+**[打开交互实验](https://archimedas0612.github.io/archimeda-risk-lab/artifacts/rc1/review-study/) · [研究设计与失败案例](studies/review-study.md) · [故障注入](studies/review-recovery.md) · [完整结果](artifacts/rc1/review-study/result.json)**
+
+冻结模型和阈值，另抽 60 批合成账户。设备关系在 30 个稳定窗口中每次都提高平均精确率，拦截量也每次都超过上限。把共享设备改为公共终端后，只有 3/30 批的排序改善。试着切换环境，观察联合规则的重叠、限额后多漏的风险和复核清单的损失。
+
+在可执行的 29 个稳定窗口里，预期价值排序按复核条件均值比较，每批都优于低风险优先。保持名单不变，让高质量证据失效，它只赢 10 批。最后用同一份清单检验交付超时后是否会重复入队。全部结论限于指定模拟机制。
+
 ### 三分钟看三个判断
 
 | 问题 | 怎样验证 | 实际结果 |
@@ -21,6 +29,7 @@ Lab把通用风险分析、算法建模、Pattern研究、策略设计与字段�
 完成下方环境安装后，运行任一实验可在本机重新生成完整 JSON：
 
 ```bash
+python -m risklab.review_study --out runs/review-study/result.json --html runs/review-study/index.html
 python -m risklab.sequence_study --out runs/sequence-order/result.json
 python -m risklab.observation_study --out runs/observation-study/result.json
 python -m risklab.rule_evidence --out runs/rule-evidence/result.json

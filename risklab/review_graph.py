@@ -29,6 +29,11 @@ def peer_counts(decisions, edges):
             for d in decisions]
 
 
+def canonical_signal(value):
+    """Normalize the normal sampler's platform-dependent tail before any use."""
+    return round(float(value), 10)
+
+
 def cohort(seed, index, devices):
     """Independent time blocks, disjoint entities. Only the last block changes regime."""
     rng = np.random.default_rng([seed, index])
@@ -42,7 +47,7 @@ def cohort(seed, index, devices):
         for user in range(size):
             key = f"{device}a{user}"
             t = index * 10000 + int(rng.integers(100, 3000))
-            signal, marker = float(rng.normal()), int(rng.random() < .25)
+            signal, marker = canonical_signal(rng.normal()), int(rng.random() < .25)
             p = expit(-3.6 + 1.15 * signal + .65 * marker + 2.25 * latent)
             rows.append({"id": key, "device": device, "t": t, "matures": t + 50,
                          "signal": signal, "marker": marker, "y": int(rng.random() < p),

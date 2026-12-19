@@ -6,7 +6,7 @@ from contextlib import closing
 from pathlib import Path
 from unittest.mock import patch
 
-from risklab.review_graph import Edge, cohort, peer_counts, score, train
+from risklab.review_graph import Edge, canonical_signal, cohort, peer_counts
 from risklab.review_policy import admit, allocate, replay, schedule, select, settle
 from risklab.review_replication import summarize
 from risklab.review_study import evaluate, experiment, fit_and_freeze, main
@@ -14,6 +14,17 @@ from risklab.rule_evidence import fingerprint
 
 
 class GraphBoundaryTests(unittest.TestCase):
+    def test_normal_tail_has_one_input_representation_across_platforms(self):
+        # Stable replication seed 8008. The two adjacent float64 encodings
+        # previously produced different cohort digests on macOS and Linux.
+        mac, linux = 3.7943661823392283, 3.794366182339228
+        self.assertNotEqual(mac, linux)
+        self.assertEqual(canonical_signal(mac), 3.7943661823)
+        self.assertEqual(canonical_signal(mac), canonical_signal(linux))
+        self.assertNotEqual(canonical_signal(mac), canonical_signal(mac + 1e-9))
+        rows, _ = cohort(8008, 2, 400)
+        self.assertEqual(next(r["signal"] for r in rows if r["id"] == "w2d297a1"), canonical_signal(mac))
+
     def test_future_self_duplicate_delayed_and_exact_ties(self):
         decisions = [dict(id="a", device="D", t=t) for t in (5, 6, 10, 11)]
         edges = [Edge("a", "D", 1, 1), Edge("b", "D", 4, 5), Edge("b", "D", 4, 5),

@@ -1,5 +1,9 @@
 # 阿基米达风险决策实验室 · 当前检查点与唯一主要待办
 
+## 选择窗延迟标签敏感性（2026-12-20）
+
+从 `b0d349b` 的合成存档复算三组联合选择。主种子首次失去保证的额外延迟为 551，填零首次改判为 559。运行 `python -W error scripts/review_delay_audit.py artifacts/rc1/review-study/result.json`，对照[专题中的边界和反例](studies/review-study.md)。仅检验延迟对选择的影响，保留原存档、依赖和后续研究方向。
+
 ## 共享设备与复核预算存档复核（2026-12-19）
 
 在 `949b123` 的独立副本上复现原始 JSON 和页面，新增 `python -W error -m risklab.review_verify artifacts/rc1/review-study`。反例将关联门槛改为 0 并重算摘要、同步页面，保留旧结果，原校验通过，新校验明确拒绝。见[反例与复现](studies/review-study.md)。实验定义与保存结果不变。发布状态由同提交 CI 和 Pages 来源清单核实，下一项研究沿用下方待办。

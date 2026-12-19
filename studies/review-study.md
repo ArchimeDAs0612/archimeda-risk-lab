@@ -72,11 +72,18 @@
 
 这些重复检验同一拟合模型在指定生成机制下的表现。变化窗中，联合规则对可执行批次的平均损失反而更高。证据质量失效后，价值排序在稳定环境中只赢了 10/29 批。下一步应分开估计复核可靠性和风险分校准误差，并检验逐笔到达时的容量分配。
 
+## 已保存的阈值能解释这张表吗？
+
+主种子稳定窗中，把关联人数门槛从 5 改成 0，保持关系分门槛 0.30，重新回放后命中从 316 变成 318，限额前损失从 1,061 变成 1,063。如果只更新门槛、冻结摘要和 HTML，表中却仍保留 316 与 1,061，旧版检查会接受这份内部不一致的副本。这个反例只在隔离副本上构造，公开主结果沿用原方案。
+
+[只读校验命令](../risklab/review_verify.py)重新运行实验，逐字段比对配置、冻结选择、所有窗口、复核和恢复记录，再从已核实的 JSON 生成页面并逐字节比对。只有拟合系数沿用原有七位小数容差，两侧冻结摘要分别按各自的系数和输入精确复算。截断种子列表、缩短系数向量或沿用旧页面也会被[反例测试](../tests/test_review_study.py)拦下。校验以当前代码和实验定义为准，无法排除代码和存档同时有误。
+
 ## 复现与本人练习
 
 按 [README](../README.md) 安装后运行。HTML 包含计算结果，可以离线打开。
 
 ```bash
+python -W error -m risklab.review_verify artifacts/rc1/review-study
 python -W error -m risklab.review_study --out runs/review-study/result.json --html runs/review-study/index.html
 python -W error -m unittest discover -s tests -p 'test_review*.py'
 ```

@@ -4,12 +4,14 @@ import sqlite3
 import unittest
 from contextlib import closing
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 from risklab.review_graph import Edge, canonical_signal, cohort, peer_counts
 from risklab.review_policy import admit, allocate, replay, schedule, select, settle
 from risklab.review_replication import summarize
 from risklab.review_study import evaluate, experiment, fit_and_freeze, main
+from risklab.review_verify import verify_directory, verify_snapshot
 from risklab.rule_evidence import fingerprint
 
 
@@ -120,6 +122,7 @@ class PublishedReviewTests(unittest.TestCase):
 
     def test_recompute_published_results_and_independent_invariants(self):
         fresh = experiment()
+        self.assertEqual(verify_directory(self.root, fresh), fingerprint(self.saved))
         # The last decimals of the liblinear optimizer can vary across operating systems.
         for r, saved in zip(fresh["runs"], self.saved["runs"]):
             for key, weights in r["frozen"]["weights"].items():
@@ -159,3 +162,68 @@ class PublishedReviewTests(unittest.TestCase):
         self.assertEqual(render(self.saved), (self.root / "index.html").read_text())
         bad = dict(self.saved, protocol="</script><script>bad()</script>")
         self.assertNotIn(bad["protocol"], render(bad))
+
+
+class SnapshotCounterexamples(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        path = Path(__file__).resolve().parents[1] / "artifacts/rc1/review-study/result.json"
+        cls.original = json.loads(path.read_text())
+
+    def setUp(self):
+        self.changed = copy.deepcopy(self.original)
+        self.run = self.changed["runs"][0]
+
+    def rebind(self):
+        inputs = self.run["inputs"]
+        self.run["freeze_sha256"] = fingerprint([self.run["frozen"], inputs["train"], inputs["select"]])
+
+    def test_rebound_threshold_and_matching_page_cannot_explain_old_actions(self):
+        from risklab.review_graph import score
+        from risklab.review_report import render
+        self.run["frozen"]["choices"]["joint"][1] = 0
+        self.rebind()
+        rows, _ = cohort(self.run["seed"], 2, 400)
+        score(rows, self.run["frozen"]["weights"])
+        stable = self.run["windows"]["stable"]
+        actual, batch = replay(rows, tuple(self.run["frozen"]["choices"]["joint"]), stable["capacity"])
+        self.assertEqual((len(batch), actual["cost"]), (318, 1063))
+        self.assertEqual((stable["joint"]["sets"]["union"]["n"], stable["joint"]["cost"]), (316, 1061))
+        with TemporaryDirectory(dir=Path.cwd()) as tmp:
+            root = Path(tmp)
+            (root / "result.json").write_text(json.dumps(self.changed))
+            (root / "index.html").write_text(render(self.changed))
+            with self.assertRaisesRegex(ValueError, "frozen.choices.joint"):
+                verify_directory(root, self.original)
+
+    def test_missing_runs_and_short_weight_vectors_cannot_hide_behind_zip(self):
+        self.changed["runs"].pop()
+        with self.assertRaisesRegex(ValueError, "length mismatch at runs"):
+            verify_snapshot(self.original, self.changed)
+        self.changed["runs"].append(self.original["runs"][-1])
+        self.run["frozen"]["weights"]["score"].pop()
+        self.rebind()
+        with self.assertRaisesRegex(ValueError, "length mismatch.*weights"):
+            verify_snapshot(self.original, self.changed)
+
+    def test_tolerance_does_not_apply_to_rates_or_self_consistency(self):
+        self.run["frozen"]["weights"]["local"][0] += 1e-10
+        with self.assertRaisesRegex(ValueError, "invalid freeze digest"):
+            verify_snapshot(self.original, self.changed)
+        self.rebind()
+        verify_snapshot(self.original, self.changed)
+        self.changed["rates"]["clear"][0] -= 1e-10
+        with self.assertRaisesRegex(ValueError, "rates.clear"):
+            verify_snapshot(self.original, self.changed)
+
+    def test_ambiguous_json_or_stale_page_fails(self):
+        with TemporaryDirectory(dir=Path.cwd()) as tmp:
+            root = Path(tmp)
+            path = root / "result.json"
+            path.write_text('{"seed":1,"seed":2}')
+            with self.assertRaisesRegex(ValueError, "duplicate"):
+                verify_directory(root, self.original)
+            path.write_text(json.dumps(self.original))
+            (root / "index.html").write_text("stale")
+            with self.assertRaisesRegex(ValueError, "HTML"):
+                verify_directory(root, self.original)

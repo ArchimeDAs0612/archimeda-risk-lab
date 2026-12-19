@@ -1,6 +1,10 @@
 # 阿基米达风险决策实验室 · 当前检查点与唯一主要待办
 
-## 当前增量研究（2026-12-19）
+## 共享设备与复核预算存档复核（2026-12-19）
+
+在 `949b123` 的独立副本上复现原始 JSON 和页面，新增 `python -W error -m risklab.review_verify artifacts/rc1/review-study`。反例将关联门槛改为 0 并重算摘要、同步页面，保留旧结果，原校验通过，新校验明确拒绝。见[反例与复现](studies/review-study.md)。实验定义与保存结果不变。发布状态由同提交 CI 和 Pages 来源清单核实，下一项研究沿用下方待办。
+
+## 关系基线与复核预算（2026-12-19）
 
 从已审阅起点 `80ee1ce` 延续关系图基线，完成[共享设备与复核预算](studies/review-study.md)和[故障恢复](studies/review-recovery.md)的本地复算。研究入口为 `risklab.review_study`，冻结输入、策略和逐批记录见[保存结果](artifacts/rc1/review-study/result.json)。保留 12% 无解、晚窗超限、固定规则超限整批阻断与证据失效反例。复核分配和 SQLite 工具均限于合成环境。无新增依赖、升版或调度。
 
